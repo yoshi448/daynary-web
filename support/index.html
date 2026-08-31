@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Daynaryのサポート、問い合わせ、データ削除、iCloud、サブスクリプションに関するFAQ。">
+  <meta name="theme-color" content="#26734d">
+  <link rel="canonical" href="https://yoshi448.github.io/daynary-web/support/">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <title>サポート — Daynary</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../" aria-label="Daynary ホーム">
+        <span class="brand-mark" aria-hidden="true">D</span><span>Daynary</span>
+      </a>
+      <nav class="site-nav" aria-label="主要ナビゲーション">
+        <a href="../privacy/">プライバシー</a>
+        <a href="../terms/">利用規約</a>
+        <a href="./" aria-current="page">サポート</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <header class="support-header">
+      <p class="eyebrow">Support</p>
+      <h1>Daynary サポート</h1>
+      <p class="lead">よくある質問と、データ・サブスクリプションを管理する方法を案内します。</p>
+    </header>
+
+    <div class="support-layout">
+      <div>
+        <section class="faq-item">
+          <h2>問い合わせる</h2>
+          <p>不具合を報告する場合は、アプリのバージョン、端末、iOSのバージョン、再現手順をお知らせください。Activity名、メモなど個人の記録内容を含める必要はありません。</p>
+        </section>
+
+        <section class="faq-item">
+          <h2>記録はどこに保存されますか？</h2>
+          <p>記録は端末上の永続SwiftData storeへ保存されます。iCloudを利用できる場合は、ユーザー自身のprivate CloudKit databaseを通じて端末間同期します。Daynary独自の保存・同期サーバーは使用しません。</p>
+        </section>
+
+        <section class="faq-item" id="delete-data">
+          <h2>すべてのデータを削除する</h2>
+          <p>アプリの「設定」→「すべてのデータを削除」から、Activity、記録、取り込み済み記録、追加情報、カテゴリー、テンプレートを削除できます。誤操作防止のため2段階の確認があります。</p>
+          <p>削除後はCalendarの連携設定・選択とHealthKitの連携確認状態もリセットされ、新しい取り込みは再設定するまで始まりません。iCloud利用時は削除内容もCloudKitを通じて端末間へ反映されますが、すべての端末への反映時刻は保証されません。</p>
+        </section>
+
+        <section class="faq-item">
+          <h2>アプリを削除した場合</h2>
+          <p>iCloudを利用していない端末内だけの記録は、アプリの削除後に復旧できない場合があります。CloudKitに残っている記録は、同じApple Accountで再インストールした後に戻る場合があります。アプリ削除だけではCloudKit上のデータ削除を保証しません。</p>
+        </section>
+
+        <section class="faq-item">
+          <h2>サブスクリプションを解約する</h2>
+          <p>Apple Accountの<a href="https://apps.apple.com/account/subscriptions">サブスクリプション管理</a>から解約できます。解約または失効しても既存の記録は削除・非表示になりません。</p>
+        </section>
+
+        <section class="faq-item">
+          <h2>English support</h2>
+          <p>For support, email us with the app version, device model, iOS version, and steps to reproduce the issue. You do not need to include personal record content such as activity names or notes.</p>
+          <p>You can delete activities, records, imported records, additional information, categories, and templates from Settings → Delete All Data. Calendar integration settings and HealthKit integration state are reset so imports do not restart until you set them up again.</p>
+        </section>
+      </div>
+
+      <aside class="card contact-card">
+        <p class="eyebrow">Contact</p>
+        <h2>メールで問い合わせ</h2>
+        <p>通常のメールアプリが開きます。</p>
+        <a class="button primary" href="mailto:daynary.app@gmail.com">daynary.app@gmail.com</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Daynary</span>
+      <nav class="footer-links" aria-label="フッターナビゲーション">
+        <a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="./">Support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
