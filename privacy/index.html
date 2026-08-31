@@ -64,12 +64,12 @@
         <p>Daynaryは広告SDK、tracking SDKおよび外部Analyticsを使用せず、記録内容を広告、マーケティングまたはデータ販売へ利用しません。OSLogへActivity名、追加情報、メモ、正確な日時、time zoneまたはUUIDを記録しません。</p>
 
         <h3>6. 保持と削除</h3>
-        <p>記録は、ユーザーが削除するまで端末上に保持され、自動的な容量整理では削除されません。設定の「すべてのデータを削除」は、端末上のActivity、記録、追加情報、カテゴリーおよびテンプレートを削除します。削除後はCalendarの連携設定・選択とHealthKitの連携確認・取り込み状態もリセットされ、再設定するまで新しい取り込みは始まりません。iCloud利用時は記録の削除内容もCloudKitを通じて同期されますが、別端末への反映完了時刻は保証されません。</p>
+        <p>記録は、ユーザーが削除するまで端末上に保持され、自動的な容量整理では削除されません。設定の「すべてのデータを削除」は、端末上のActivity、記録、追加情報、カテゴリーおよびテンプレートを削除します。削除後はCalendarの連携設定・選択とHealthKitの連携確認・取り込み状態もリセットされ、再設定するまで新しいHealthデータの読み取りや外部データの取り込みは始まりません。iCloud利用時は記録の削除内容もCloudKitを通じて同期されますが、別端末への反映完了時刻は保証されません。</p>
         <p>アプリだけを削除した場合、端末内だけにあった記録は復旧できないことがあります。CloudKitに残る記録は再インストール後に復元される場合があります。</p>
 
         <h3>7. 権限と連携の管理</h3>
         <p>CalendarおよびHealthKitのアクセス権限は、iOSの設定またはヘルスケアアプリから変更できます。Calendar連携はDaynaryの設定からOFFにできます。権限または連携を無効にすると新しい読み取りや取り込みは停止しますが、取り込み済みのDaynary記録は自動削除されません。既存記録はアプリ内から個別に、または「すべてのデータを削除」で削除できます。</p>
-        <p>「すべてのデータを削除」はiOSまたはヘルスケアアプリ側のアクセス許可自体を取り消しませんが、Daynary側のHealthKit連携状態をリセットします。再び取り込むには、Daynary内で連携を再設定してください。</p>
+        <p>「すべてのデータを削除」はiOSまたはヘルスケアアプリ側のアクセス許可自体を取り消しませんが、Daynary側のHealthKit連携状態をリセットします。Healthサマリーや統計の読み取りと取り込みを再開するには、Daynary内で連携を再設定してください。</p>
 
         <h3>8. 安全管理と第三者サービス</h3>
         <p>Daynaryは、iOSのデータ保護、SwiftData、ユーザー自身のプライベートCloudKitデータベースおよびStoreKitを利用して情報を取り扱います。CloudKit、StoreKit、App StoreおよびiCloudにはAppleの規約とプライバシーポリシーが適用されます。Daynary独自の保存・同期・分析サーバーは使用しません。</p>
@@ -105,12 +105,12 @@
         <p>Daynary uses no advertising SDK, tracking SDK, or external analytics and does not use records for advertising, marketing, or data sales. OSLog does not record activity names, additional information, notes, exact dates and times, time zones, or UUIDs.</p>
 
         <h3>6. Retention and Deletion</h3>
-        <p>Records remain on the device until you delete them and are never removed automatically to free space. “Delete All Data” in Settings deletes on-device activities, records, additional information, categories, and templates. It also resets Calendar integration settings and selections and Daynary’s HealthKit integration and import state, so no new import begins until you set up the integration again. When iCloud is used, record deletions also sync through CloudKit, but the time when they reach every device is not guaranteed.</p>
+        <p>Records remain on the device until you delete them and are never removed automatically to free space. “Delete All Data” in Settings deletes on-device activities, records, additional information, categories, and templates. It also resets Calendar integration settings and selections and Daynary’s HealthKit integration and import state, so no new Health data reads or external-data imports begin until you set up the integration again. When iCloud is used, record deletions also sync through CloudKit, but the time when they reach every device is not guaranteed.</p>
         <p>Deleting only the app may make device-only records unrecoverable. Records remaining in CloudKit may return after reinstalling the app.</p>
 
         <h3>7. Permissions and Integration Controls</h3>
         <p>You can change Calendar and HealthKit permissions in iOS Settings or the Health app. You can turn Calendar integration off in Daynary Settings. Disabling access or an integration stops new reads or imports but does not automatically delete previously imported Daynary records. You can delete existing records individually or with “Delete All Data.”</p>
-        <p>“Delete All Data” does not itself revoke permission in iOS Settings or the Health app, but it resets Daynary’s HealthKit integration state. To import again, set up the integration again in Daynary.</p>
+        <p>“Delete All Data” does not itself revoke permission in iOS Settings or the Health app, but it resets Daynary’s HealthKit integration state. To resume Health summaries, statistics reads, or imports, set up the integration again in Daynary.</p>
 
         <h3>8. Safeguards and Third-Party Services</h3>
         <p>Daynary handles information using iOS data protection, SwiftData, your private CloudKit database, and StoreKit. Apple terms and privacy policies apply to CloudKit, StoreKit, the App Store, and iCloud. Daynary does not operate a proprietary storage, sync, or analytics server.</p>
