@@ -268,13 +268,83 @@ summary::-webkit-details-marker { display: none; }
 .language-nav a, .document-links a { min-height: 44px; display: flex; align-items: center; }
 .document-links { border-top: 1px solid var(--rule); padding-top: 14px; font-weight: 650; }
 .legal-document h2 { margin-top: 60px; padding-top: 42px; border-top: 1px solid var(--rule); }
-.legal-document h3, .faq-item + .faq-item { margin-top: 36px; }
+.legal-document h3 { margin-top: 36px; }
 .legal-document h4 { margin: 24px 0 0; color: var(--ink); line-height: 1.5; }
-.legal-document p, .faq-item p, .contact-card p { margin-top: 12px; }
-.support-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 6%; align-items: start; margin-top: 42px; }
-.faq-item h2, .contact-card h2 { font-size: 1.25rem; }
+.legal-document p, .support p { margin-top: 12px; }
+
+/* Terms and support */
+.terms, .support { max-width: 790px; padding-top: clamp(20px, 5vw, 68px); }
+.document-title, .document-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+.document-title .eyebrow, .document-title .language-nav, .document-intro .meta { margin: 0; }
+.document-title h1 { flex-basis: 100%; font-size: clamp(1.75rem, 6vw, 3rem); }
+.document-intro { margin-block: 24px 12px; }
+.document-intro h2 { font-size: 1.3rem; margin: 0; padding: 0; border: none; }
+.document-intro a { display: flex; align-items: center; min-height: 44px; }
+.terms #english, .support #english { margin-top: var(--space); padding-top: 12px; border-top: 1px solid var(--rule); }
+.terms h3:lang(en) { line-height: 1.35; }
+
+/* Support topics and answers */
+.topics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 24px;
+  padding: 10px 24px;
+  border-radius: 18px;
+  background: var(--paper);
+}
+.topics a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-height: 48px;
+  padding-block: 8px;
+  font-weight: 650;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.topics a::after {
+  content: "";
+  flex: none;
+  width: .4em;
+  height: .4em;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translate(-2px, -2px) rotate(45deg);
+}
+.topics a:hover { text-decoration: underline; }
+.support > section > section { margin-top: 42px; }
+.support h3 { font-size: clamp(1.3rem, 3vw, 1.55rem); }
+.support section .language-nav { margin-top: 6px; }
+.support .questions { display: block; }
+.support .questions summary, .delete-steps h4 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  line-height: 1.55;
+  padding-block: 16px;
+}
+.support .questions summary:hover, .support .questions details[open] summary { color: var(--accent); }
+.support .questions details p, .delete-steps p { margin: 0; }
+.support details[open], .delete-steps { padding-bottom: 20px; }
+.delete-steps { border-bottom: 1px solid var(--rule); }
+.delete-steps h4 { margin: 0; color: var(--ink); }
+.support .questions p + p, .support ol, .support ol + p { margin-top: 12px; }
+.support ol { padding-left: 1.6em; }
+.support li + li { margin-top: 8px; }
+.support li::marker { font-weight: 650; color: var(--accent); }
 .contact-card { background: var(--paper); padding: 26px; border-radius: 22px; }
-.contact-card .button { margin-top: 14px; padding-inline: 15px; }
+.contact-card .button { max-width: 100%; margin-top: 16px; padding-inline: 16px; }
+@media (max-width: 600px) {
+  .topics { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 16px; padding: 6px 12px; font-size: .92rem; }
+  .support > section > section { margin-top: 34px; }
+  .contact-card { padding: 18px; }
+}
 
 /* Privacy policy */
 .privacy { padding-top: clamp(36px, 5vw, 68px); }
@@ -507,7 +577,6 @@ summary::-webkit-details-marker { display: none; }
   .walkthrough .jump { align-self: start; margin: 0; }
   .guide-list { grid-template-columns: 1fr; }
   .questions { grid-template-columns: 1fr; gap: 16px; }
-  .support-layout { grid-template-columns: 1fr; gap: 35px; }
 }
 
 @media (max-width: 700px) {
@@ -554,7 +623,6 @@ summary::-webkit-details-marker { display: none; }
   .pitch .jump { font-size: .8rem; }
   .badge img { height: 44px; }
   .topbar { gap: 6px; }
-  .contact-card { padding: 18px; }
 }
 /* Keep the existing reading mode for the bilingual documents and support. */
 @media (prefers-color-scheme: dark) {
