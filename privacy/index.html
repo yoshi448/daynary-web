@@ -51,135 +51,263 @@
     </div>
   </header>
 
-  <main id="main" class="wrap page">
+  <main id="main" class="wrap page privacy">
     <header class="legal-header">
-      <p class="eyebrow">Privacy Policy</p>
+      <p class="eyebrow" lang="en">Privacy Policy</p>
       <h1>プライバシーポリシー</h1>
-      <p class="lead">Daynaryがアプリ内で取り扱う情報、その利用目的、保存先、およびユーザーが利用できる管理方法を説明します。</p>
-      <p class="meta">最終更新日：2026年12月12日 / Last updated: December 12, 2026</p>
-      <nav class="language-nav" aria-label="言語内リンク">
+      <nav class="language-nav" aria-label="言語を選ぶ">
         <a href="#japanese">日本語</a>
         <a href="#english" lang="en">English</a>
       </nav>
     </header>
 
     <article class="legal-document">
-      <section id="japanese">
-        <h2>日本語</h2>
-        <p>本プライバシーポリシーは、Daynaryがアプリ内で取り扱う情報、その利用目的、保存先およびユーザーが利用できる管理方法を説明します。</p>
+      <section id="japanese" lang="ja">
+        <header class="policy-intro">
+          <h2>記録の取り扱いと管理</h2>
+          <p class="meta">最終更新日 <time datetime="2026-12-19">2026年12月19日</time></p>
+        </header>
+        <dl class="policy-summary">
+          <div>
+            <dt>記録の保存先</dt>
+            <dd>記録は端末に保存し、通常の記録はご自身のiCloudが使えるときに同期できます。<a href="#health-ja">ヘルスケアから取り込んだ記録</a>とそのコピーは取り込んだ端末だけに保存し、同期・端末バックアップの対象外です。</dd>
+          </div>
+          <div>
+            <dt>入力した内容</dt>
+            <dd>行動名やメモなどの記録内容は、アプリ独自の分析イベントやクラッシュログに加えず、広告・マーケティング・データ販売にも使いません。</dd>
+          </div>
+          <div>
+            <dt>Googleへの送信</dt>
+            <dd>初回起動時からGoogleのFirebaseで利用・購入状況を分析し、不具合を調べます。<a href="#analytics-ja">送信内容と目的（第5節）</a></dd>
+          </div>
+          <div>
+            <dt>連携と削除</dt>
+            <dd>カレンダーとヘルスケアの連携は任意です。記録はアプリで1件ずつ、または設定から<a href="#delete-ja">まとめて削除</a>できます。</dd>
+          </div>
+        </dl>
 
-        <h3>1. 入力した記録と保存先</h3>
-        <p>Daynaryは、ユーザーが入力したActivity、記録日時、追加情報、メモ、カテゴリー、日テンプレートを、SwiftDataを使って端末に永続保存します。第3節のHealthKit由来の記録を除き、iCloudを利用できる場合はユーザー自身のプライベートCloudKitデータベースを通じて端末間同期します。Daynary運営者が独自サーバーを通じて記録内容を受信または閲覧する仕組みはありません。</p>
-        <p>「iCloud利用可能」という表示は、個々の記録の同期完了、別端末への反映完了または完全なバックアップを意味しません。</p>
-        <p>通知の曜日・時刻・入力項目の設定は端末内だけに保存します。通知の行動名や項目名はロック画面に表示される場合があります。通知から入力した値は通常の記録として保存し、通知の予約データや解析には含めません。</p>
+        <h3>1. 記録の保存と同期</h3>
+        <p>Daynaryは、行動名、記録の日時、追加情報、メモ、カテゴリー、日テンプレートを端末に保存します。Daynaryの運営者が独自のサーバーで記録内容を受け取ったり、閲覧したりする仕組みはありません。</p>
+        <p>iCloudを利用できるときは、第3節の記録を除き、ご自身のiCloudの非公開領域を通じて端末間で同期します。「iCloud利用可能」と表示されても、すべての記録が同期されたこと、別の端末に反映されたこと、完全なバックアップがあることは保証されません。</p>
+        <p>通知の曜日・時刻・入力項目の設定は、その端末だけに保存します。ロック画面に行動名や項目名が表示される場合があります。通知から入力した値は通常の記録として保存し、通知の予約データや利用状況の分析には含めません。</p>
 
-        <h3>2. Calendar連携</h3>
-        <p>Calendar連携は初期状態でOFFです。ユーザーが明示的にONへ変更してアクセスを許可した場合、選択したCalendarから直近90日の予定タイトル、開始・終了時刻、重複防止用identifierおよび終日判定を読み取ります。終日予定は取り込まず、位置情報、参加者および説明文は保存しません。</p>
-        <p>取り込んだ内容はDaynaryの記録として保存され、Calendar連携をOFFにした場合や元の予定を削除した場合も自動削除されません。選択したCalendarのidentifierと取り込み設定は端末内に保存します。</p>
+        <h3>2. カレンダーとの連携</h3>
+        <p>カレンダー連携は初期設定ではオフです。ご自身でオンにしてアクセスを許可すると、選んだカレンダーから直近90日間の予定を読み取ります。読み取るのはタイトル、開始・終了時刻、重複を防ぐためのID、終日予定かどうかです。終日予定は取り込まず、場所、参加者、説明文は保存しません。</p>
+        <p>選んだカレンダーを識別する情報と取り込み設定は端末に保存します。連携をオフにしたり、元の予定を削除したりしても、Daynaryに取り込んだ記録は残ります。</p>
 
-        <h3 id="health-ja">3. HealthKit連携</h3>
-        <p>PremiumのHealthKit連携は、ユーザーが許可したWorkout、歩数、歩行・走行距離を読み取ります。DaynaryはHealthKitへデータを書き込みません。</p>
-        <p>取り込んだワークアウト、時刻、歩数、距離と、それらの記録から作ったコピーは、取り込んだ端末内の専用のSwiftDataストアにだけ保存します。iCloud同期と端末バックアップの対象外です。別の端末には自動で表示されず、アプリまたはDaynaryの全データを削除すると失われます。</p>
-        <p>取り込み時に「Running」などの大まかな分類で作成または再利用した行動は、通常の記録にも使えます。行動の定義（名前、アイコン、色、カテゴリー）は同期対象のストアに残る場合があります。これにはワークアウトの時刻、HealthKitの識別子、歩数、距離、HealthKitが取り込み元であることを示す情報は含まれません。</p>
-        <p>HealthKitは読み取り許可の拒否をアプリに通知しないため、Daynaryは拒否された場合と読み取れるデータがない場合を区別できません。</p>
+        <h3 id="health-ja">3. ヘルスケアとの連携</h3>
+        <p>Premiumでは、Appleのヘルスケアと連携できます。許可したワークアウト、歩数、歩行・走行距離を読み取ります。Daynaryからヘルスケアへの書き込みは行いません。</p>
+        <p>取り込んだワークアウトとその時刻、歩数、距離、これらの記録から作ったコピーは、通常の記録と分けて、取り込んだ端末だけに保存します。<strong>iCloud同期と端末バックアップの対象外です。</strong>別の端末には自動で表示されず、アプリまたはDaynaryの全データを削除すると失われます。</p>
+        <p>取り込み時に新しく作る、または再利用する「ランニング」などの行動は、通常の記録にも使えます。行動の名前、アイコン、色、カテゴリーは同期対象に残る場合があります。これらにワークアウトの時刻、ヘルスケアの識別情報、歩数、距離、取り込み元がヘルスケアであることを示す情報は含まれません。</p>
+        <p>Appleの連携機能（HealthKit）は、読み取りの許可が拒否されたことをアプリに通知しません。そのため、Daynaryは許可がない場合と、読み取れるデータがない場合を区別できません。</p>
 
-        <h3>4. 購入情報</h3>
-        <p>Premiumの購入、請求、返金およびサブスクリプション管理にはAppleのStoreKitとApp Storeを使用します。DaynaryはAppleが検証した商品と取引状態を端末上で確認してPremiumの利用可否を判断します。Daynary運営者は、支払カード番号などApple Accountの決済情報を取得しません。</p>
+        <h3>4. 購入とお支払い</h3>
+        <p>Premiumの購入、請求、返金、サブスクリプションの管理にはAppleのApp Storeと購入の仕組み（StoreKit）を使います。Daynaryは、Appleが検証した商品と取引状況を端末で確認し、Premiumを利用できるか判断します。</p>
+        <p>Daynaryの運営者は、カード番号などApple Accountの決済情報を取得しません。購入状況の分析については第5節をご覧ください。</p>
 
-        <h3 id="analytics-ja">5. 共有、解析およびログ</h3>
-        <p>CSV、JSONまたはPDFの書き出しデータは、ユーザーが保存先または共有先を明示的に選んだ場合にだけアプリ外へ渡されます。共有後の取扱いは選択したサービスに従います。</p>
-        <h4>利用状況の分析とクラッシュの調査</h4>
-        <p>Daynaryアプリでは、初回起動時からGoogle Firebase AnalyticsとFirebase Crashlyticsを使用します。利用状況の分析のため、あらかじめ決めた名前の操作イベント、アプリ・端末・OSの情報、アプリインスタンス識別子をFirebase Analyticsに送信します。</p>
-        <p>クラッシュの原因を調べて改善するため、クラッシュ時のスタックトレース、端末・OSの情報をFirebase Crashlyticsに送信します。</p>
-        <h4>計測する操作</h4>
-        <p>初回チュートリアルの各段階への到達・完了・スキップ、初期アクティビティの追加設定と結果、表示したタブや統計画面の種類を計測します。</p>
-        <p>記録画面・選択画面の表示とキャンセル、保存の成否と失敗理由の分類、追加情報の種類と件数の範囲、比較・週表示・テンプレートの利用、外部取り込みの種類と結果を計測します。</p>
-        <p>統計画面では、カードの種類・表示順・閲覧・操作、選択期間、画面を前面に表示した時間の範囲、退出理由を決められた区分で計測します。この滞在時間の計測では正確な秒数を送信しません。</p>
-        <p>通知機能の案内表示と利用、設定の保存・有効化、権限や予約の結果、通知からの記録の成否も計測します。実際に届いた通知の数や、通知から入力した値は計測しません。</p>
-        <h4>購入とレビュー依頼</h4>
-        <p>Premiumの案内や購入画面を開いた経路、プラン、購入・復元の結果、確認済みの無料・Premiumの利用状態を計測します。購入、更新、試用期間から有料への転換を含む、検証済みの本番取引をFirebase Analyticsの購入計測機能に渡します。</p>
-        <p>App Storeのレビュー依頼機能を呼び出したときは、きっかけとなった操作と、確認できる範囲でこの端末での記録追加の累計操作回数・操作日数、初回の呼び出しかどうかを送信します。ダイアログの表示や評価・レビューの投稿は計測しません。</p>
+        <h3 id="analytics-ja">5. 情報の共有とアプリの品質改善</h3>
         <h4>記録内容の保護</h4>
-        <p>行動名、項目名、入力した数値やメモなどの追加情報、生活記録の正確な日時、HealthKitやカレンダーなどから取り込んだ内容、Apple Accountの識別子を、アプリ独自のイベント、パラメータ、クラッシュログに追加しません。OSLogにも記録内容やUUIDを記録しません。</p>
-        <p>記録内容を広告、マーケティング、データ販売に利用しません。解析データを広告やデータ販売に利用せず、Firebase Analyticsの広告識別子（IDFA）とベンダー識別子（IDFV）の収集を無効にしています。</p>
+        <p>行動名や項目名、入力した値、メモ、生活記録の正確な日時は、アプリ独自の分析イベントやその付加情報、クラッシュログに含めません。ヘルスケアやカレンダーから取り込んだ内容、Apple Accountの識別情報も同様です。</p>
+        <p>端末の動作ログにも、記録内容や個々のデータを区別するID（UUID）を書き込みません。</p>
 
-        <h3>6. 保持と削除</h3>
-        <p>記録は、ユーザーが削除するまで端末上に保持され、自動的な容量整理では削除されません。設定の「すべてのデータを削除」は、ローカル専用のHealthKit由来記録を含む端末内の両方のストアから、Activity、記録、追加情報、カテゴリーおよびテンプレートを削除します。削除後はCalendarの連携設定・選択とDaynary内のHealthKit連携・取り込み状態もリセットされ、再設定するまで新しいHealthデータの読み取りや外部データの取り込みは始まりません。同期対象記録の削除はiCloud利用時にCloudKitを通じて反映されますが、別端末への反映完了時刻は保証されません。</p>
-        <p>アプリを削除すると、バックアップ対象外のHealthKit由来記録はその端末から失われます。CloudKitに残る同期対象記録は再インストール後に復元される場合があります。</p>
-        <p>全データの削除が完了すると、端末内の通知設定と予約を解除し、初期カテゴリーだけを用意し直します。追加したカテゴリーと初期アクティビティは自動復元しません。</p>
+        <h4>利用状況の分析と不具合の調査</h4>
+        <p>アプリは初回起動時から、GoogleのFirebaseを使って利用状況を分析し、不具合の原因を調べます。操作に関する情報は、あらかじめ決めた区分で送信します。</p>
+        <table class="policy-table">
+          <caption>Googleに送る情報と利用目的</caption>
+          <tbody>
+            <tr><th scope="rowgroup" colspan="2">Firebase Analytics</th></tr>
+            <tr>
+              <th scope="row">送る情報</th>
+              <td>
+                <ul>
+                  <li>画面の閲覧や操作の流れ、表示時間の範囲（正確な秒数は含みません）</li>
+                  <li>機能を使った回数や日数、設定・権限の状態、追加項目の種類と件数の範囲</li>
+                  <li>操作の成否と失敗の種類</li>
+                  <li>利用プラン（無料・Premium）、購入・復元の結果、更新や無料試用から有料への移行</li>
+                  <li>アプリ・端末・OSの情報と、インストールごとに割り当てるID（アプリインスタンス識別子）</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">目的</th>
+              <td>操作しづらい箇所を見つけて機能を改善し、購入や更新の状況を把握するためです。</td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr><th scope="rowgroup" colspan="2">Firebase Crashlytics</th></tr>
+            <tr>
+              <th scope="row">送る情報</th>
+              <td>アプリが異常終了したときの診断情報（処理の流れを示すスタックトレースなど）と、端末・OSの情報</td>
+            </tr>
+            <tr>
+              <th scope="row">目的</th>
+              <td>不具合の原因を調べて修正するためです。</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>購入の計測には、Appleが検証した実際の取引情報を使います。カード番号などの決済情報は含みません。</p>
+        <p>通知が実際に届いたか、レビュー依頼が表示されたか、評価やレビューを投稿したかは計測しません。</p>
 
-        <h3>7. 権限と連携の管理</h3>
-        <p>CalendarおよびHealthKitのアクセス権限は、iOSの設定またはヘルスケアアプリから変更できます。Calendar連携はDaynaryの設定からOFFにできます。権限または連携を無効にすると新しい読み取りや取り込みは停止しますが、取り込み済みのDaynary記録は自動削除されません。既存記録はアプリ内から個別に、または「すべてのデータを削除」で削除できます。</p>
-        <p>「すべてのデータを削除」はiOSまたはヘルスケアアプリ側のアクセス許可自体を取り消しませんが、Daynary側のHealthKit連携状態をリセットします。Healthサマリーや統計の読み取りと取り込みを再開するには、Daynary内で連携を再設定してください。</p>
-        <p>通知の許可はiOSの設定から、行動ごとの通知は行動編集画面から変更できます。通知を無効にしても保存済みの記録は削除しません。</p>
+        <h4>広告とデータ販売について</h4>
+        <p>記録内容を広告、マーケティング、データ販売に利用しません。解析データも広告やデータ販売に利用しません。Firebase Analyticsでは、広告識別子（IDFA）とアプリ提供元ごとの端末識別子（IDFV）の収集を無効にしています。</p>
 
-        <h3>8. 安全管理と第三者サービス</h3>
-        <p>Daynaryは、iOSのデータ保護、SwiftData、ユーザー自身のプライベートCloudKitデータベース、StoreKit、Google Firebase Analytics、およびFirebase Crashlyticsを利用します。CloudKit、StoreKit、App Store、iCloudおよびFirebaseには各提供者の規約とプライバシーポリシーが適用されます。Daynary独自の保存・同期・分析サーバーは使用しません。</p>
+        <h4>Googleのプライバシー情報</h4>
+        <ul class="policy-links">
+          <li><a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによるサイトやアプリの情報の利用</a></li>
+          <li><a href="https://firebase.google.com/support/privacy?hl=ja">Firebaseのプライバシーとセキュリティ</a></li>
+        </ul>
+
+        <h4>データの書き出しと共有</h4>
+        <p>CSV・JSON・PDFに書き出したデータは、ご自身で保存先や共有先を選んだ場合にだけアプリの外に渡されます。その後の取り扱いは、選んだサービスの方針に従います。</p>
+
+        <h3 id="delete-ja">6. 記録の保管と削除</h3>
+        <p>保存した記録は、ご自身で削除するまで端末に残ります。空き容量を増やすために自動で削除することはありません。記録はアプリ内から1件ずつ削除できます。</p>
+        <h4>「すべてのデータを削除」を使うとき</h4>
+        <p>Daynaryの「設定」から「すべてのデータを削除」を選ぶと、端末に保存された行動、記録、追加情報、カテゴリー、テンプレートを削除します。ヘルスケアから取り込んだ記録とそのコピーも対象です。iCloudを利用している場合、同期対象の記録の削除はほかの端末にも反映されますが、すべての端末に反映される時刻は保証されません。</p>
+        <p>削除が完了すると、カレンダーの選択と連携設定、アプリ内のヘルスケア連携と取り込み状態をリセットし、端末内の通知設定と予約も解除します。初期カテゴリーだけを作り直し、ご自身で追加したカテゴリーや初期アクティビティは自動復元しません。</p>
+        <p>この操作の対象はDaynaryに保存したデータと設定です。すでにGoogleに送信した解析データを削除する操作ではありません。</p>
+        <h4>アプリを削除するとき</h4>
+        <p>ヘルスケアから取り込んだ記録とそのコピーは失われます。iCloudに残る通常の記録は、アプリを再インストールしたときに戻る場合があります。</p>
+
+        <h3>7. 連携とアクセス許可の管理</h3>
+        <p>カレンダーのアクセス許可は端末の「設定」で、ヘルスケアのアクセス許可は「設定」または「ヘルスケア」アプリで変更できます。カレンダー連携はDaynaryの「設定」からもオフにできます。</p>
+        <p>許可や連携をオフにすると、新たな読み取りや取り込みは止まります。取り込んだ記録は残ります。削除する方法は<a href="#delete-ja">第6節</a>をご覧ください。</p>
+        <p>「すべてのデータを削除」を実行しても、端末側のアクセス許可は取り消されません。取り込みを再開するには、Daynaryで連携を設定し直してください。サマリーや統計でヘルスケアのデータを読み取る場合も、再設定が必要です。</p>
+        <p>通知の許可は端末の「設定」で、行動ごとの通知はDaynaryの行動編集画面で変更できます。通知をオフにしても保存済みの記録は残ります。</p>
+
+        <h3>8. 情報の保護と外部サービス</h3>
+        <p>Daynaryは、端末のデータ保護機能を使い、記録を端末に保存します。保存にはAppleのSwiftData、同期にはご自身のiCloudの非公開領域（CloudKit）を使います。Daynary独自の保存・同期・分析サーバーは運用していません。</p>
+        <p>iCloud、CloudKit、App Store、StoreKitにはAppleの規約とプライバシーポリシーが、Firebase AnalyticsとFirebase CrashlyticsにはGoogleの規約とプライバシーポリシーが適用されます。</p>
 
         <h3>9. ポリシーの変更</h3>
-        <p>機能または情報の取扱いを変更する場合は、本ポリシー、アプリ内説明、Privacy ManifestおよびApp Storeのプライバシー回答を実際のデータフローに合わせて更新します。重要な変更は、合理的に可能な方法で適用前に案内します。</p>
+        <p>機能や情報の取り扱いが変わるときは、このポリシー、アプリ内の説明、Apple向けのデータ取り扱いの申告書（Privacy Manifest）、App Storeのプライバシー回答を実際の取り扱いに合わせて更新します。重要な変更は、可能な限り適用前にお知らせします。</p>
 
         <h3>10. お問い合わせ</h3>
-        <p>本ポリシーに関するお問い合わせ：<a href="mailto:daynary.app@gmail.com">daynary.app@gmail.com</a></p>
+        <p>プライバシーに関するご質問は、<a href="mailto:daynary.app@gmail.com">daynary.app@gmail.com</a> までお寄せください。</p>
       </section>
 
       <section id="english" lang="en">
-        <h2>English</h2>
-        <p>This Privacy Policy explains the information Daynary handles in the app, why it is used, where it is stored, and the controls available to you.</p>
+        <header class="policy-intro">
+          <h2>Daynary privacy at a glance</h2>
+          <p class="meta">Last updated <time datetime="2026-12-19">December 19, 2026</time></p>
+        </header>
+        <dl class="policy-summary">
+          <div>
+            <dt>Storage</dt>
+            <dd>Records are saved on your device. Regular entries can sync through your own iCloud account when available. <a href="#health-en">Apple Health imports</a> and their copies stay on that device, outside iCloud sync and device backups.</dd>
+          </div>
+          <div>
+            <dt>What you enter</dt>
+            <dd>We keep your record contents, including activity names and notes, out of our custom analytics events and crash logs. We don’t sell your records or use them for advertising or marketing.</dd>
+          </div>
+          <div>
+            <dt>What goes to Google</dt>
+            <dd>Daynary uses Google’s Firebase services from the first launch to analyze usage and purchases and investigate crashes. <a href="#analytics-en">What we send and why (section 5)</a></dd>
+          </div>
+          <div>
+            <dt>Your choices</dt>
+            <dd>Calendar and Apple Health are optional. Delete individual entries in the app or <a href="#delete-en">all records at once</a> in Settings.</dd>
+          </div>
+        </dl>
 
-        <h3>1. Records You Enter and Their Storage</h3>
-        <p>Daynary stores activities, record times, additional information, notes, categories, and day templates persistently on your device using SwiftData. Except for HealthKit-derived records described below, records sync between your devices through your private CloudKit database when iCloud is available. The Daynary operator has no proprietary server that receives or provides access to the contents of your records.</p>
-        <p>“iCloud Available” does not mean that every record has finished syncing, reached another device, or forms a complete backup.</p>
-        <p>Reminder days, times, and selected input fields are stored only on this device. Activity and field names may appear on the Lock Screen. Values entered from a notification are saved as ordinary records and are not included in scheduled notifications or analytics.</p>
+        <h3>1. How your records are stored and synced</h3>
+        <p>Daynary saves activity names, dates and times, additional fields, notes, categories and day templates on your device. We don’t run a server that receives or lets us view the contents of your records.</p>
+        <p>When iCloud is available, your records sync between your devices through your private iCloud storage, with the exception described in section 3. “iCloud Available” doesn’t guarantee that every entry has finished syncing, appeared on your other devices or been fully backed up.</p>
+        <p>Reminder schedules and the fields you select for reminders stay on your device. Activity and field names may appear on the Lock Screen. Values you enter from a notification become regular records. We keep those values out of scheduled notifications and usage analytics.</p>
 
-        <h3>2. Calendar Integration</h3>
-        <p>Calendar integration is off by default. If you explicitly turn it on and grant access, Daynary reads event titles, start and end times, identifiers used for deduplication, and the all-day flag for the most recent 90 days from calendars you select. All-day events are skipped. Locations, attendees, and descriptions are not stored.</p>
-        <p>Imported content is saved as Daynary records and is not deleted automatically if you turn Calendar integration off or delete the original event. Selected calendar identifiers and import preferences are stored on the device.</p>
+        <h3>2. Connecting your calendar</h3>
+        <p>Calendar access is off by default. If you turn it on and grant permission, Daynary reads events from the past 90 days in the calendars you choose. It reads the title, start and end times, an ID to prevent duplicates, and whether the event lasts all day. It skips all-day events and doesn’t save locations, attendees or event descriptions.</p>
+        <p>Your device stores the IDs of the calendars you select and your import preferences. Entries you’ve already imported stay in Daynary even if you disconnect Calendar or delete the original event.</p>
 
-        <h3 id="health-en">3. HealthKit Integration</h3>
-        <p>Premium HealthKit integration reads workouts, step count, and walking and running distance that you permit. Daynary never writes data to HealthKit.</p>
-        <p>Imported workouts, times, steps, distances, and copies of those records stay on the device that imported them. Daynary keeps them in a separate SwiftData store excluded from iCloud sync and device backups. They do not appear automatically on other devices. Deleting the app or all Daynary data removes them.</p>
-        <p>An import may create or reuse a general activity such as “Running” that you can also use for ordinary records. Its name, icon, color, and category may remain in the synced store. These details include no workout times, HealthKit identifiers, step counts, distances, or indication that the activity came from HealthKit.</p>
-        <p>HealthKit does not tell apps when read access is denied, so Daynary cannot distinguish denied access from a period with no readable data.</p>
+        <h3 id="health-en">3. Connecting Apple Health</h3>
+        <p>With Premium, you can connect Apple Health. Daynary reads only the workouts, step counts and walking and running distances you allow. It doesn’t write to Apple Health.</p>
+        <p>Imported workouts, times, step counts, distances and copies of these records stay on the device that imported them, separate from regular entries. <strong>They are excluded from iCloud sync and device backups.</strong> They won’t automatically appear on another device. Deleting the app or all Daynary data removes them.</p>
+        <p>An import can create or reuse a general activity such as “Running” that you can also use for regular entries. Its name, icon, color and category may still sync. Those details contain no workout times, Health data IDs, step counts, distances or indication that the activity came from Apple Health.</p>
+        <p>Apple’s HealthKit doesn’t tell Daynary if you deny read access. The app can’t distinguish a denied request from a period with no data to read.</p>
 
-        <h3>4. Purchase Information</h3>
-        <p>Premium purchases, billing, refunds, and subscription management use Apple StoreKit and the App Store. Daynary checks Apple-verified products and transaction status on the device to determine Premium access. The Daynary operator does not receive payment details from your Apple Account, such as card numbers.</p>
+        <h3>4. Purchases and billing</h3>
+        <p>Apple handles Premium purchases, billing, refunds and subscriptions through the App Store and StoreKit. Daynary checks Apple-verified product and transaction details on your device to determine whether you have Premium access.</p>
+        <p>We don’t receive your card number or other payment details from your Apple Account. Section 5 explains how we measure purchases.</p>
 
-        <h3 id="analytics-en">5. Sharing, Analytics, and Logs</h3>
-        <p>CSV, JSON, or PDF exports leave the app only after you explicitly choose a save location or sharing destination. The selected service controls the data after it is shared.</p>
-        <h4>Usage analytics and crash reports</h4>
-        <p>The Daynary app uses Google Firebase Analytics and Firebase Crashlytics from the first launch. To understand how people use the app, Daynary sends predefined interaction events, app, device and operating system information, and an app instance identifier to Firebase Analytics.</p>
-        <p>To diagnose and fix crashes, Daynary sends crash stack traces and information about your device and operating system to Firebase Crashlytics.</p>
-        <h4>What we measure</h4>
-        <p>We measure which tutorial steps you reach, complete or skip, whether you choose to add starter activities and whether that succeeds, and which tabs and statistics screens you view.</p>
-        <p>We measure when you open or cancel the record editor or activity picker, whether saves succeed, categories of save errors, types and count ranges of additional fields, use of comparisons, week view and templates, and types and outcomes of imports.</p>
-        <p>For statistics, we measure the types and order of cards shown, views and interactions, selected periods, time spent in the foreground and reasons for leaving. We use predefined ranges for time on screen and do not send exact seconds for this measurement.</p>
-        <p>We also measure views and use of the reminder introduction, saving and enabling reminders, permission and scheduling outcomes, and whether saving a record from a notification succeeds. We do not measure actual notification delivery or collect the values you enter in notifications for analytics.</p>
-        <h4>Purchases and review requests</h4>
-        <p>We measure how you reach Premium offers and the purchase screen, the plan, purchase and restore outcomes, and verified Free or Premium status. Daynary passes verified production transactions, including purchases, renewals and conversions from a trial to a paid subscription, to Firebase Analytics for purchase measurement.</p>
-        <p>When Daynary calls the App Store review request API, we send the action that triggered the call and, when known, the total number of record addition actions on this device, the number of days with these actions, and whether this was the first call. We do not measure whether a prompt appeared or you submitted a rating or review.</p>
+        <h3 id="analytics-en">5. Data sharing and app improvements</h3>
         <h4>How we protect your records</h4>
-        <p>Daynary does not add activity names, field names, entered values, notes, exact record dates or times, imported content from HealthKit or Calendar, or Apple Account identifiers to custom events, parameters or crash logs. We do not write your record content or UUIDs to OSLog.</p>
-        <p>We do not use your records for advertising, marketing or data sales. We do not sell analytics data or use it for advertising. Collection of the advertising identifier (IDFA) and identifier for vendor (IDFV) is disabled in Firebase Analytics.</p>
+        <p>We keep your record contents out of our custom analytics events, the details sent with them and crash logs. This includes activity and field names, values you enter, notes, and the exact dates and times of your records. We also exclude data imported from Apple Health or Calendar and your Apple Account ID.</p>
+        <p>Daynary keeps record contents and unique data identifiers (UUIDs) out of your device’s system logs.</p>
 
-        <h3>6. Retention and Deletion</h3>
-        <p>Records remain on the device until you delete them and are never removed automatically to free space. “Delete All Data” in Settings deletes activities, records, additional information, categories, and templates from both on-device stores, including local-only HealthKit-derived records. It also resets Calendar integration settings and selections and Daynary’s HealthKit integration and import state, so no new Health data reads or external-data imports begin until you set up the integration again. Deletions of synchronized records also propagate through CloudKit when available, but the time when they reach every device is not guaranteed.</p>
-        <p>Deleting the app permanently removes backup-excluded HealthKit-derived records on that device. Synchronized records remaining in CloudKit may return after reinstalling the app.</p>
-        <p>After Delete All Data succeeds, Daynary clears reminder settings and scheduled notifications on the device and restores only the default categories. It does not automatically restore categories you added or starter activities.</p>
+        <h4>Understanding usage and investigating crashes</h4>
+        <p>From the first time you open Daynary, we use Google’s Firebase services to analyze usage and investigate crashes. We use predefined categories to report how you interact with the app.</p>
+        <table class="policy-table">
+          <caption>What we send to Google and why</caption>
+          <tbody>
+            <tr><th scope="rowgroup" colspan="2">Firebase Analytics</th></tr>
+            <tr>
+              <th scope="row">Data</th>
+              <td>
+                <ul>
+                  <li>Which screens you view, what you do there and how long you stay (in ranges, without exact seconds)</li>
+                  <li>How often and on how many days you use features, your settings and permissions, field types and field counts grouped into ranges</li>
+                  <li>Whether actions succeed and what kinds of errors occur</li>
+                  <li>Your plan (Free or Premium), purchase and restore results, renewals and conversions from a free trial to a paid subscription</li>
+                  <li>App, device and operating system details, plus an app instance ID that distinguishes one installation from another</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Purpose</th>
+              <td>To find where people have trouble using the app, improve features and understand purchases and renewals.</td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr><th scope="rowgroup" colspan="2">Firebase Crashlytics</th></tr>
+            <tr>
+              <th scope="row">Data</th>
+              <td>Crash diagnostics, including a stack trace showing what the app was doing when it crashed, and details about your device and operating system</td>
+            </tr>
+            <tr>
+              <th scope="row">Purpose</th>
+              <td>To identify the causes of crashes and fix them.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>We measure purchases using actual App Store transactions verified by Apple. This excludes your card number and other payment details.</p>
+        <p>We don’t measure whether notifications arrive, whether a review prompt appears or whether you submit a rating or review.</p>
 
-        <h3>7. Permissions and Integration Controls</h3>
-        <p>You can change Calendar and HealthKit permissions in iOS Settings or the Health app. You can turn Calendar integration off in Daynary Settings. Disabling access or an integration stops new reads or imports but does not automatically delete previously imported Daynary records. You can delete existing records individually or with “Delete All Data.”</p>
-        <p>“Delete All Data” does not itself revoke permission in iOS Settings or the Health app, but it resets Daynary’s HealthKit integration state. To resume Health summaries, statistics reads, or imports, set up the integration again in Daynary.</p>
-        <p>You can change notification permission in iOS Settings and Activity reminders in the Activity editor. Disabling reminders does not delete saved records.</p>
+        <h4>Advertising and data sales</h4>
+        <p>We don’t use your records for advertising, marketing or data sales. We don’t sell analytics data or use it for advertising. Firebase Analytics is configured to disable collection of the advertising identifier (IDFA) and the device identifier for the app vendor (IDFV).</p>
 
-        <h3>8. Safeguards and Third-Party Services</h3>
-        <p>Daynary uses iOS data protection, SwiftData, your private CloudKit database, StoreKit, Google Firebase Analytics, and Firebase Crashlytics. The providers' terms and privacy policies apply to CloudKit, StoreKit, the App Store, iCloud, and Firebase. Daynary does not operate a proprietary storage, sync, or analytics server.</p>
+        <h4>Google’s privacy information</h4>
+        <ul class="policy-links">
+          <li><a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from sites and apps</a></li>
+          <li><a href="https://firebase.google.com/support/privacy?hl=en">Privacy and security in Firebase</a></li>
+        </ul>
 
-        <h3>9. Changes to This Policy</h3>
-        <p>If features or information handling change, we will update this policy, in-app explanations, the Privacy Manifest, and App Store privacy answers to match the actual data flow. Material changes will be communicated before they apply when reasonably possible.</p>
+        <h4>Exporting and sharing your records</h4>
+        <p>CSV, JSON and PDF exports leave the app only when you choose where to save them or whom to share them with. The service you choose determines how it handles the data after that.</p>
+
+        <h3 id="delete-en">6. Keeping and deleting records</h3>
+        <p>Daynary keeps records on your device until you delete them. It never removes them automatically to free up space. You can delete individual entries in the app.</p>
+        <h4>Using Delete All Data</h4>
+        <p>In Daynary, choose Settings → Delete All Data to remove activities, records, additional fields, categories and templates from your device. This includes Apple Health imports and their copies. If you use iCloud, deletions of synced records also reach your other devices. We can’t guarantee when every device will reflect the changes.</p>
+        <p>Once deletion is complete, Daynary clears your calendar selections and resets connection and import settings for Calendar and Apple Health. It also clears reminder settings and scheduled notifications on the device. Only the default categories are recreated. Daynary doesn’t automatically restore your custom categories or starter activities.</p>
+        <p>This action applies to your data and settings in Daynary. It doesn’t delete analytics data already sent to Google.</p>
+        <h4>Deleting the app</h4>
+        <p>Deleting the app removes Apple Health imports and their copies from the device. Regular records still in iCloud may return when you reinstall Daynary.</p>
+
+        <h3>7. Managing connections and permissions</h3>
+        <p>Manage Calendar access in your device’s Settings and Apple Health access in Settings or the Health app. You can also disconnect Calendar in Daynary’s Settings.</p>
+        <p>Turning off access or disconnecting a service stops new reads and imports. Records you already imported stay in Daynary. See <a href="#delete-en">section 6</a> for how to delete them.</p>
+        <p>Delete All Data doesn’t revoke permissions on your device. You’ll need to reconnect services in Daynary before imports resume or the app can read Apple Health data for summaries and statistics again.</p>
+        <p>You can change notification permissions in your device’s Settings and edit individual reminders in Daynary’s activity editor. Turning reminders off leaves existing records intact.</p>
+
+        <h3>8. Data protection and third-party services</h3>
+        <p>Daynary uses your device’s data protection features. It stores your records on your device using Apple’s SwiftData and syncs eligible records through your private iCloud storage (CloudKit). We don’t run our own servers for storage, syncing or analytics.</p>
+        <p>Apple’s terms and privacy policy apply to iCloud, CloudKit, the App Store and StoreKit. Google’s terms and privacy policy apply to Firebase Analytics and Firebase Crashlytics.</p>
+
+        <h3>9. Changes to this policy</h3>
+        <p>When features or the way we handle information change, we update this policy, the in-app explanations, the app’s data declaration (Privacy Manifest) and our App Store privacy answers to reflect those changes. Whenever reasonably possible, we’ll let you know about important changes before they take effect.</p>
 
         <h3>10. Contact</h3>
-        <p>Privacy questions: <a href="mailto:daynary.app@gmail.com">daynary.app@gmail.com</a></p>
+        <p>For privacy questions, email <a href="mailto:daynary.app@gmail.com">daynary.app@gmail.com</a>.</p>
         <nav class="document-links" aria-label="More in English"><a href="/daynary-web/terms/#english">Terms of Use</a> <a href="/daynary-web/support/#english">Support</a></nav>
       </section>
     </article>

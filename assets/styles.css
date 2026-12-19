@@ -276,6 +276,47 @@ summary::-webkit-details-marker { display: none; }
 .contact-card { background: var(--paper); padding: 26px; border-radius: 22px; }
 .contact-card .button { margin-top: 14px; padding-inline: 15px; }
 
+/* Privacy policy */
+.privacy { padding-top: clamp(36px, 5vw, 68px); }
+.privacy .legal-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; }
+.privacy .eyebrow, .privacy .language-nav, .privacy .meta { margin: 0; }
+.privacy .language-nav { gap: 16px; font-size: .92rem; }
+.privacy h1 { order: 1; flex-basis: 100%; font-size: clamp(1.68rem, 6vw, 3rem); }
+.privacy section + section { margin-top: var(--space); padding-top: 36px; border-top: 1px solid var(--rule); }
+.policy-intro { display: flex; gap: 6px 20px; align-items: baseline; justify-content: space-between; flex-wrap: wrap; }
+.privacy .policy-intro h2 {
+  font-size: 1.28rem;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.privacy #japanese { margin-top: 24px; }
+.policy-summary { margin-block: 16px 48px; padding: 4px clamp(16px, 3vw, 30px); border-radius: 20px; background: var(--paper); line-height: 1.65; }
+.policy-summary > div { display: grid; grid-template-columns: 10.5rem 1fr; gap: 4px 18px; padding-block: 18px; }
+.policy-summary > div + div { border-top: 1px solid var(--rule); }
+.policy-summary dt { font-weight: 700; color: var(--ink); }
+.policy-summary dd { text-wrap: pretty; }
+.policy-summary a { display: inline-block; max-width: 100%; }
+.privacy h3 { font-size: 1.42rem; margin-top: 46px; }
+.privacy h4 { font-size: 1.07rem; }
+.policy-table { width: 100%; margin-block: 20px; border-collapse: collapse; text-align: left; }
+.policy-table caption { text-align: left; margin-bottom: 10px; font-weight: 650; color: var(--ink); }
+.policy-table th, .policy-table td { border-bottom: 1px solid var(--rule); vertical-align: top; padding-block: 14px; }
+.policy-table th[scope="rowgroup"] { padding: 10px 14px; background: var(--paper); color: var(--accent); }
+.policy-table th[scope="row"] { width: 7em; padding-right: 12px; color: var(--ink); }
+.policy-table ul { padding-left: 1.2em; }
+.policy-table li::marker { color: var(--accent); }
+.policy-table li + li { margin-top: 8px; }
+.policy-links { margin-top: 8px; list-style: none; }
+.policy-links a { display: inline-flex; min-height: 44px; align-items: center; }
+@media (max-width: 680px) {
+  .privacy { padding-top: 20px; }
+  .policy-summary > div { grid-template-columns: 1fr; padding-block: 12px; }
+  .privacy h3 { font-size: 1.25rem; }
+  .policy-table th[scope="row"] { width: min(5.2em, 45%); padding-right: 8px; }
+  .policy-table { font-size: .96rem; line-height: 1.6; }
+}
+
 /* Guide lead and worked examples */
 .guide-top, .reading {
   display: grid;
