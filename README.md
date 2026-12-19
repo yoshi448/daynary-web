@@ -44,9 +44,13 @@ rmdir "$preview"
 ## 更新方法
 
 1. 各 `index.html` の `<title>`、`<meta name="description">`、`<main>` 内を直接編集します。ガイドを増やすときは `guides/{slug}/` と `en/guides/{slug}/` に同名で用意し、両トップと関連記事からリンクします。プランと操作名は日米の公開ストアとリリース済みの実装に照合します。
-2. 共通のヘッダー、フッター、SEO設定は [tools/sync.py](tools/sync.py)、スタイルは [assets/styles.css](assets/styles.css) で管理します。`python3 tools/sync.py`（Python 3.9以上、標準ライブラリのみ）で各HTMLの本文外と `sitemap.xml` を更新し、生成結果を一緒にコミットします。公開サーバーではPythonを使いません。
-3. `python3 tools/sync.py --check` で日英のガイドの対応と再生成差分を確認し、`git diff --check` とブラウザで確認します。トップ2件の構造化データはSchema.orgのSoftwareApplicationです。未確認の評価やレビューを補わないでください。
+2. 共通のヘッダー、フッター、SEO設定は [tools/sync.py](tools/sync.py)、スタイルは [assets/styles.css](assets/styles.css) で管理します。`python3 tools/sync.py`（Python 3.9以上、標準ライブラリのみ）でこれらのHTMLと `sitemap.xml` を同期します。共通文書の英語本文末尾にある `nav.document-links` の中身も自動更新されます。生成結果を一緒にコミットします。公開サーバーではPythonを使いません。
+3. `python3 tools/sync.py --check` で保存済みHTMLを検査します。日英のガイドの対応、必須6テーマのファイルと両トップからのリンク、本文と共通部分の内部リンク、アンカー、画像、CSSへの参照、SVGの参照先、OGP画像、再生成差分を確認します。404画面のリンクも対象です。エラーは終了コードと対象ファイルで報告します。ファイルの書き換えや外部通信はありません。続けて `git diff --check` とブラウザでの表示・外部遷移を確認します。トップ2件の構造化データはSchema.orgのSoftwareApplicationです。未確認の評価やレビューを補わないでください。
 4. 配信先のホスト設定は [ホスト直下のrobots.txt](https://yoshi448.github.io/robots.txt) で確認します。このリポジトリの `robots.txt` はプロジェクト配下にあり、ホスト全体のクロールを制御できません。
+
+### プライバシーポリシー
+
+アプリ本体の公開原稿 `docs/legal/PRIVACY_POLICY.md` と日英のアプリ内説明を基に、最終更新日と本文を両言語で合わせます。第3節のHealthKitの保存先、第5節の計測、第8節の第三者サービスは、利用規約・サポートの補足と両トップのFAQも同時に確認します。アプリの実装・Privacy Manifest、Firebaseの設定、日米のストア申告を照合し、申告側に差分がある場合は別途対応します。Webの更新だけではApp Store Connectの回答は変わりません。
 
 ### 画像
 
@@ -58,6 +62,6 @@ rmdir "$preview"
 
 通常は地域指定のない [DaynaryのストアURL](https://apps.apple.com/app/id6807365304) を使用します。公式サイト用のキャンペーンリンクがApp Store Connectで発行された場合は、対象のアプリIDと地域制限の有無を確認し、次の手順で切り替えます。
 
-1. トップと全ガイドの `<main>` 内で `class="badge"` とダウンロード用 `class="button"` のリンク先を発行済みURLへ置き換えます。HTML内の `&` は `&amp;` とし、トークンは自作しません。
+1. トップと全ガイドの `<main>` 内で、記録例直後の `a.guide-store`、`a.badge`、ダウンロード用の `a.button` のリンク先を発行済みURLへ置き換えます。HTML内の `&` は `&amp;` とし、トークンは自作しません。
 2. JSON-LD、プライバシーに関する案内、購読管理は通常URLのままにします。日英のリンクから同じアプリに到達し、クエリが保持されることを確認します。
 3. 公開前後を同じ30日単位で比較し、初回ダウンロードと国別推移を見ます。App Store Connectの参照元アプリがChatGPTの流入、Web参照元や公式サイト専用キャンペーンの流入、判別できない流入を区別します。公式サイト経由だけでは、その前の検索やAIの紹介元は特定できません。

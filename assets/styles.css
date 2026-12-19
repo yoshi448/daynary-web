@@ -264,8 +264,9 @@ summary::-webkit-details-marker { display: none; }
 .page { padding-block: var(--space); }
 .legal-header, .legal-document, .support-header { max-width: 790px; margin-inline: auto; }
 .support-header { max-width: none; }
-.language-nav { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 20px; }
-.language-nav a { min-height: 44px; display: flex; align-items: center; }
+.language-nav, .document-links { display: flex; flex-wrap: wrap; gap: 0 24px; margin-top: 20px; }
+.language-nav a, .document-links a { min-height: 44px; display: flex; align-items: center; }
+.document-links { border-top: 1px solid var(--rule); padding-top: 14px; font-weight: 650; }
 .legal-document h2 { margin-top: 60px; padding-top: 42px; border-top: 1px solid var(--rule); }
 .legal-document h3, .faq-item + .faq-item { margin-top: 36px; }
 .legal-document h4 { margin: 24px 0 0; color: var(--ink); line-height: 1.5; }
@@ -283,7 +284,15 @@ summary::-webkit-details-marker { display: none; }
   align-items: center;
   padding-block: clamp(52px, 6.2vw, 88px);
 }
-.guide-top { padding-top: clamp(28px, 4vw, 66px); }
+.guide-top { padding-top: clamp(28px, 4vw, 66px); row-gap: 16px; }
+.guide-store {
+  grid-column: -2 / -1;
+  justify-self: center;
+  font-size: .94rem;
+  line-height: 1.5;
+}
+.guide-store img { width: 36px; flex: none; border-radius: 23%; }
+.guide-store small { display: block; color: var(--muted); font-size: .84rem; font-weight: 450; }
 .guide-top h1 { font-size: clamp(2rem, 3.7vw, 3.25rem); word-break: keep-all; }
 .guide-top h1:lang(en) { font-size: clamp(2.2rem, 4.1vw, 3.7rem); }
 .guide-top .lead { line-height: 1.85; }
@@ -420,7 +429,8 @@ summary::-webkit-details-marker { display: none; }
 
 @media (max-width: 840px) {
   .guide-top, .reading { grid-template-columns: minmax(0, 1fr); max-width: 610px; gap: 32px; }
-  .guide-top { padding-top: 18px; }
+  .guide-top { padding-top: 18px; row-gap: 16px; }
+  .guide-top header { margin-bottom: 16px; }
   .guide-top .lead { font-size: 1.05rem; }
   .back { margin-bottom: 10px; }
   .example { width: 100%; }
@@ -526,7 +536,7 @@ summary::-webkit-details-marker { display: none; }
   body:has(.page) :focus-visible { outline-color: #f9d698; }
 }
 @media print {
-  .site-header, .site-footer, .language-nav, .actions, .download { display: none; }
+  .site-header, .site-footer, .language-nav, .document-links, .actions, .download, .guide-store { display: none; }
   .page, .block { padding-block: 20px; }
   .hero { background: white; }
 }
