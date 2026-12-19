@@ -72,6 +72,7 @@
         <section class="faq-item">
           <h2>記録はどこに保存されますか？</h2>
           <p>記録は端末上の永続SwiftData storeへ保存されます。iCloudを利用できる場合は、ユーザー自身のprivate CloudKit databaseを通じて端末間同期します。Daynary独自の保存・同期サーバーは使用しません。</p>
+          <p>ただし、<a href="/daynary-web/privacy/#health-ja">HealthKitから取り込んだ記録とそのコピー</a>は取り込んだ端末だけに保存され、iCloud同期と端末バックアップの対象外です。アプリを削除すると失われます。</p>
         </section>
 
         <section class="faq-item" id="delete-data">
@@ -93,6 +94,7 @@
         <section class="faq-item" id="english" lang="en">
           <h2>English support</h2>
           <p>For support, email us with the app version, device model, iOS version, and steps to reproduce the issue. You do not need to include personal record content such as activity names or notes.</p>
+          <p>Ordinary records can sync through iCloud. <a href="/daynary-web/privacy/#health-en">HealthKit imports and their copies</a> stay on the importing device and are excluded from iCloud sync and device backups. Deleting the app removes them.</p>
           <p>You can delete activities, records, imported records, additional information, categories, and templates from Settings → Delete All Data. Calendar integration settings and HealthKit integration state are reset so imports do not restart until you set them up again.</p>
         </section>
       </div>
