@@ -51,62 +51,377 @@
     </div>
   </header>
 
-  <main id="main" class="wrap page">
-    <header class="support-header">
-      <p class="eyebrow">Support</p>
-      <h1>Daynary サポート</h1>
-      <p class="lead">よくある質問と、データ・サブスクリプションを管理する方法を案内します。</p>
-      <nav class="language-nav" aria-label="言語内リンク">
+  <main id="main" class="wrap page support">
+    <header class="document-title">
+      <p class="eyebrow" lang="en">Support</p>
+      <nav class="language-nav" aria-label="言語を選ぶ">
         <a href="#japanese">日本語</a>
         <a href="#english" lang="en">English</a>
       </nav>
+      <h1>Daynary サポート</h1>
     </header>
 
-    <div class="support-layout" id="japanese">
-      <div>
-        <section class="faq-item">
-          <h2>問い合わせる</h2>
-          <p>不具合を報告する場合は、アプリのバージョン、端末、iOSのバージョン、再現手順をお知らせください。Activity名、メモなど個人の記録内容を含める必要はありません。</p>
+    <section id="japanese" lang="ja">
+      <header class="document-intro">
+        <h2>よくある質問</h2>
+      </header>
+      <nav class="topics" aria-label="質問のカテゴリー">
+        <a href="#start-ja">はじめに</a>
+        <a href="#records-ja">記録</a>
+        <a href="#storage-ja">保存・引き継ぎ</a>
+        <a href="#deletion-ja">データの削除</a>
+        <a href="#premium-ja">Premium</a>
+        <a href="#contact-ja">お問い合わせ</a>
+      </nav>
+
+      <section id="start-ja">
+        <h3>はじめに</h3>
+        <p>「記録」タブの「日」で日付を選び、＋をタップします。行動を選んで開始時刻を確認し、「記録を保存」をタップすると、その日のタイムラインに表示されます。</p>
+        <p>「設定」→「使い方を体験する」で、練習用のデータを使って操作を試せます。</p>
+        <nav class="language-nav" aria-label="使い方を調べる">
+          <a href="/daynary-web/#how">画面で見る使い方</a>
+          <a href="/daynary-web/#guides">用途別ガイド一覧</a>
+        </nav>
+      </section>
+
+      <section class="questions" id="records-ja">
+        <h3>記録について</h3>
+        <details>
+          <summary>過去の行動を記録するには？</summary>
+          <p>「記録」の「日」で過去の日付を選べます。「週」の＋は今日の記録用です。</p>
+          <ol>
+            <li>記録したい日を選び、＋をタップします。</li>
+            <li>行動を選びます。一覧にないときは「新しい行動を作成」を使います。</li>
+            <li>開始時刻を合わせ、必要なら「終了時刻を追加」で終了時刻も設定し、「記録を保存」をタップします。</li>
+          </ol>
+          <p><a href="/daynary-web/guides/daily-activity-log/">1日の行動を記録する方法</a></p>
+        </details>
+        <details>
+          <summary>前日の記録をコピーするには？</summary>
+          <p>先にコピー先の日付を選びます。<strong>「コピー先の記録を置き換える」を選ぶと、その日にある記録が削除されます。</strong></p>
+          <ol>
+            <li>「記録」→「日」でコピー先の日を選び、＋から「前日の記録をコピー」を開きます。</li>
+            <li>コピー元・コピー先・件数を確認します。コピー先に記録があれば「既存の記録を残して追加」を選び、重複がないか確認します。</li>
+            <li>「コピー」をタップし、コピー先で時刻などを直します。</li>
+          </ol>
+          <p>項目が見つからないときは、選んだ日の前日に記録があるか、検索欄が空かを確認してください。<a href="/daynary-web/guides/daily-routine/">生活リズムを振り返る例</a>もご覧ください。</p>
+        </details>
+        <details>
+          <summary>保存した記録を修正するには？</summary>
+          <p>「記録」→「日」で該当日を開き、タイムラインの記録をタップします。時刻やメモを直し、画面下の「記録を保存」をタップします。</p>
+          <p><a href="/daynary-web/guides/time-tracking-without-timer/">あとから時間を修正する例</a></p>
+        </details>
+      </section>
+
+      <section class="questions" id="storage-ja">
+        <h3>データの保存・引き継ぎ</h3>
+        <p><strong>機種変更の前にご確認ください。</strong><a href="/daynary-web/privacy/#health-ja">ヘルスケアから取り込んだ記録とそのコピー</a>は取り込んだ端末だけに残ります。iCloud同期と端末バックアップの対象外で、アプリを削除すると失われます。</p>
+        <details>
+          <summary>記録はどこに保存されますか？</summary>
+          <p>無料版でもPremiumでも端末に保存され、オフラインでも記録・閲覧・編集できます。通常の記録とカレンダーから取り込んだ記録は、ご自身のiCloudで同期できます。Daynary独自の保存サーバーはありません。</p>
+        </details>
+        <details>
+          <summary>機種変更で記録を引き継ぐには？</summary>
+          <p><strong>新しい端末で必要な記録を確認するまで、古い端末を消去したり、アプリや記録を削除したりしないでください。</strong>同期中の削除は新しい端末にも反映されます。</p>
+          <ol>
+            <li>古い端末をインターネットに接続し、Daynaryの「設定」→「iCloudの状態」を確認します。「このデバイスのみ」なら、先に古い端末のiCloud設定を確認します。大切な記録は別途控えておきます。</li>
+            <li>新しい端末でも同じApple AccountでiCloudにサインインし、DaynaryでiCloudを使えるようにします。</li>
+            <li>新しい端末でDaynaryを開き、最近の記録や大切な日の内容を両端末で見比べます。</li>
+          </ol>
+          <p>引き継げるのはiCloudに同期された記録です。「利用可能」だけでは全件の引き継ぎを確認できません。見つからない場合は<a href="#contact-ja">お問い合わせください</a>。</p>
+        </details>
+        <details>
+          <summary>iPhoneとiPadで同期するには？</summary>
+          <p>両方の端末で同じApple AccountのiCloudを使います。Premiumは不要です。</p>
+          <ol>
+            <li>両端末の「設定」→自分の名前→「iCloud」で、<a href="https://support.apple.com/ja-jp/118225">iCloudを使うアプリの一覧</a>を開き、Daynaryがオンか確認します。</li>
+            <li>両端末をインターネットに接続し、Daynaryの「設定」→「iCloudの状態」と、同じ日付の記録を確認します。</li>
+          </ol>
+          <p>「利用可能」はiCloudアカウントを使えるという意味です。同期やバックアップの完了を示す表示ではありません。ヘルスケア由来の記録とコピーは同期されません。</p>
+        </details>
+        <details>
+          <summary>同期されないときは何を確認すればよいですか？</summary>
+          <p><strong>アプリや記録を削除せず、</strong>両端末で次の順に確認してください。</p>
+          <ol>
+            <li>同じ日付を開き、同期対象外のヘルスケア由来の記録やコピーではないか確認します。</li>
+            <li>Daynaryの「設定」で「iCloudの状態」を見ます。「オフライン」なら再接続し、「このデバイスのみ」なら端末のiCloudへのサインイン、利用制限、Daynaryの設定を確認します。</li>
+            <li>両端末が同じApple AccountでiCloudを使っているか確認します。「確認中」「iCloudで問題が発生」の場合は、時間をおいて状態を確認します。</li>
+          </ol>
+          <p>「利用可能」でも反映にかかる時間は一定ではありません。解決しない場合は、両端末の状態を添えて<a href="#contact-ja">お問い合わせください</a>。</p>
+        </details>
+        <details>
+          <summary>同期・バックアップ・書き出しはどう違いますか？</summary>
+          <p>同期は変更や削除をほかの端末にも反映します。バックアップは復旧に備えた控えです。<strong>書き出したファイルをDaynaryに読み込んで復元する機能はありません。</strong></p>
+          <p>Premiumでは「設定」→「データを書き出す」でCSV・JSON・PDFと期間を選び、「ファイルを作成して保存」でアプリの外に控えを残せます。</p>
+        </details>
+      </section>
+
+      <section class="questions" id="deletion-ja">
+        <h3>データの削除</h3>
+        <details>
+          <summary>アプリを削除するとどうなりますか？</summary>
+          <p><strong>ヘルスケアから取り込んだ記録とコピーは失われます。</strong>ほかの記録も端末にしかない場合は復旧できないことがあります。先に必要な控えを残してください。</p>
+          <p>アプリを削除してもiCloud上の記録がすべて消えるとは限りません。同じApple AccountでiCloudを使うと、残っている記録が再び表示されることがあります。</p>
+          <p>アプリの削除だけではPremiumは解約されません。解約は<a href="https://apps.apple.com/account/subscriptions">Appleのサブスクリプション管理</a>で行います。</p>
+        </details>
+
+        <section class="delete-steps" id="delete-data">
+          <h4>すべてのデータを削除するには？</h4>
+          <p><strong>この操作は取り消せません。</strong>この端末の行動、記録、追加情報、カテゴリー、日テンプレートを削除します。取り込み済みの記録とコピーも対象です。ヘルスケア由来の記録とコピーは同期・端末バックアップの対象外で、復旧できません。</p>
+          <p>iCloudで同期するデータの削除はほかの端末にも反映されます。反映時刻は一定ではありません。必要な控えを先に残してください。</p>
+          <ol>
+            <li>Daynaryの「設定」→「すべてのデータを削除」を開きます。</li>
+            <li>対象を確認して「削除手順へ」を選びます。</li>
+            <li>最後の確認で「すべて削除」を選ぶと、削除後に最初の案内画面に戻ります。</li>
+          </ol>
+          <p>カレンダーの選択・連携、アプリ内のヘルスケア連携と取り込み状態、行動の通知設定もリセットされます。取り込みの再開には連携の再設定が必要です。<a href="/daynary-web/privacy/#delete-ja">削除の範囲と残る情報</a>をご確認ください。</p>
         </section>
 
-        <section class="faq-item">
-          <h2>記録はどこに保存されますか？</h2>
-          <p>記録は端末上の永続SwiftData storeへ保存されます。iCloudを利用できる場合は、ユーザー自身のprivate CloudKit databaseを通じて端末間同期します。Daynary独自の保存・同期サーバーは使用しません。</p>
-          <p>ただし、<a href="/daynary-web/privacy/#health-ja">HealthKitから取り込んだ記録とそのコピー</a>は取り込んだ端末だけに保存され、iCloud同期と端末バックアップの対象外です。アプリを削除すると失われます。</p>
+        <details>
+          <summary>外部連携を解除すると、取り込んだ記録も消えますか？</summary>
+          <p>取り込んだ記録は残ります。新しい取り込みを止めるには、Daynaryの「設定」→「Calendar取り込み」で「カレンダー連携」をオフにします。ヘルスケアは端末の「設定」または「ヘルスケア」アプリでDaynaryの読み取り許可を変更します。</p>
+          <p>全データを削除しても端末側のアクセス許可は取り消されません。取り込みやヘルスケアの読み取りを再開するには、Premiumで「設定」から「Calendar取り込み」または「ヘルスケア」を設定し直してください。</p>
+        </details>
+      </section>
+
+      <section class="questions" id="premium-ja">
+        <h3>Premiumについて</h3>
+        <details>
+          <summary>無料版とPremiumの違いは？</summary>
+          <p>無料で記録の追加・編集・検索、前日コピー、数値やテキストの追加、7日・30日の基本統計を使えます。</p>
+          <p>Premiumでは、カテゴリーの追加・名前変更、日テンプレート、別の日からのコピー、高度な検索、長期間の統計や詳細分析、外部取り込み、書き出しなどが使えます。<a href="/daynary-web/#plans">プランを比較する</a></p>
+        </details>
+        <details>
+          <summary>購入したのにPremiumが使えないときは？</summary>
+          <p>まずDaynaryの「設定」→「現在のプラン」が「Premium」か「Free」かを確認します。</p>
+          <ol>
+            <li>承認待ちの場合は購入の完了を待ちます。購入時と同じApple AccountをApp Storeで使い、<a href="https://apps.apple.com/account/subscriptions">サブスクリプション管理</a>で契約が有効か確認します。</li>
+            <li>有効なのに「Free」の場合は、インターネットに接続して「Premiumの詳細」→「購入を復元」を試します。</li>
+          </ol>
+          <p>再購入はせず、解決しない場合は<a href="https://support.apple.com/ja-jp/108096">Appleの購入に関する案内</a>を確認するか、<a href="#contact-ja">お問い合わせください</a>。</p>
+        </details>
+        <details>
+          <summary>購入を復元するには？</summary>
+          <p>「購入を復元」はApp StoreでPremiumの購入状況を再確認する操作です。<strong>行動の記録は復元されません。</strong></p>
+          <ol>
+            <li>購入時のApple AccountでApp Storeにサインインし、Daynaryの「設定」→「Premiumの詳細」を開きます。</li>
+            <li>「購入を復元」をタップします。結果を確認し、「設定」の「現在のプラン」を見ます。</li>
+          </ol>
+        </details>
+        <details>
+          <summary>サブスクリプションを解約するには？</summary>
+          <p>Appleで自動更新を止めます。アプリの削除だけでは解約できません。</p>
+          <ol>
+            <li><a href="https://apps.apple.com/account/subscriptions">サブスクリプション管理</a>を開きます。端末の「設定」→自分の名前→「サブスクリプション」からも開けます。</li>
+            <li>Daynaryを選び、「サブスクリプションをキャンセル」をタップして画面の案内に従います。</li>
+          </ol>
+          <p>通常は支払済み期間の終了まで利用できます。契約が見つからない場合は<a href="https://support.apple.com/ja-jp/118428">Appleの解約手順</a>をご覧ください。</p>
+        </details>
+        <details>
+          <summary>解約した後も記録は残りますか？</summary>
+          <p>はい。利用期間が終わっても記録や追加情報を閲覧・編集できます。取り込み済みの記録、行動、カテゴリー、日テンプレートも削除・非表示にならず、保存先も変わりません。</p>
+          <p>新たな取り込みや書き出しなどのPremium専用機能は利用期間の終了時に使えなくなります。<a href="/daynary-web/terms/#expiration-ja">Premium終了後の記録</a></p>
+        </details>
+        <details>
+          <summary>返金を申請するには？</summary>
+          <p>返金はAppleに申請します。Appleが審査するため、承認は保証されません。</p>
+          <ol>
+            <li>購入時のApple Accountで<a href="https://reportaproblem.apple.com/">Appleの返金申請窓口</a>にサインインします。</li>
+            <li>「返金をリクエストする」を選び、理由を選んで次に進み、Daynaryの購入を選んで送信します。</li>
+          </ol>
+          <p>購入が表示されない場合は<a href="https://support.apple.com/ja-jp/118223">Appleの返金手順</a>をご覧ください。</p>
+        </details>
+      </section>
+
+      <section class="contact-card" id="contact-ja">
+        <h3>お問い合わせ</h3>
+        <p>不具合のご連絡には、Daynaryの「設定」にある「バージョン」、端末の機種、iOSまたはiPadOSのバージョン、問題が起きるまでの操作と症状をお書きください。</p>
+        <p>行動名やメモなど、個人的な記録内容を送る必要はありません。</p>
+        <a class="button" href="mailto:daynary.app@gmail.com">daynary.app@gmail.com</a>
+      </section>
+    </section>
+
+    <section id="english" lang="en">
+      <header class="document-intro">
+        <h2>Daynary Support</h2>
+        <a href="#japanese" lang="ja">日本語</a>
+      </header>
+      <nav class="topics" aria-label="Support topics">
+        <a href="#start-en">Get started</a>
+        <a href="#records-en">Recording</a>
+        <a href="#storage-en">Sync &amp; transfer</a>
+        <a href="#deletion-en">Delete data</a>
+        <a href="#premium-en">Premium</a>
+        <a href="#contact-en">Contact</a>
+      </nav>
+
+      <section id="start-en">
+        <h3>Getting started</h3>
+        <p>On the Record tab, choose Day, select a date and tap +. Pick an activity, check the start time and tap Save record. Your entry appears on that day’s timeline.</p>
+        <p>To practice with sample records, open Settings and tap Try the guided tour.</p>
+        <nav class="language-nav" aria-label="Learn to use Daynary">
+          <a href="/daynary-web/en/#how">How it works</a>
+          <a href="/daynary-web/en/#guides">Browse all guides</a>
+        </nav>
+      </section>
+
+      <section class="questions" id="records-en">
+        <h3>Recording activities</h3>
+        <details>
+          <summary>How do I log a past activity?</summary>
+          <p>Select Day on the Record tab to enter a past date. In Week view, + adds a record for today.</p>
+          <ol>
+            <li>Choose the date you want to log and tap +.</li>
+            <li>Pick an activity or tap Create a new activity if it’s missing.</li>
+            <li>Set the start time. Use Add end time if needed, then tap Save record.</li>
+          </ol>
+          <p><a href="/daynary-web/en/guides/daily-activity-log/">How to log a day’s activities</a></p>
+        </details>
+        <details>
+          <summary>How do I copy the previous day’s records?</summary>
+          <p>Choose the day you’re copying to first. <strong>Replace Destination Records deletes the entries already on that day.</strong></p>
+          <ol>
+            <li>In Record → Day, select the destination date. Tap +, then Copy Previous Day’s Records.</li>
+            <li>Check both dates and the record count. If the destination has entries, choose Add While Keeping Existing Records and check for duplicates.</li>
+            <li>Tap Copy, then adjust times and other details on the destination day.</li>
+          </ol>
+          <p>If the option is missing, make sure the preceding day has records and the search field is empty. See <a href="/daynary-web/en/guides/daily-routine/">how to copy and adjust a routine</a>.</p>
+        </details>
+        <details>
+          <summary>How do I correct a saved record?</summary>
+          <p>In Record → Day, open the date and tap the entry on the timeline. Edit the times or note, then tap Save record at the bottom.</p>
+          <p><a href="/daynary-web/en/guides/time-tracking-without-timer/">An example of adjusting times later</a></p>
+        </details>
+      </section>
+
+      <section class="questions" id="storage-en">
+        <h3>Storage, sync and device changes</h3>
+        <p><strong>Before switching devices, check for <a href="/daynary-web/privacy/#health-en">Apple Health imports and their copies</a>.</strong> They stay only on the device that imported them and are excluded from iCloud sync and device backups. Deleting the app removes them.</p>
+        <details>
+          <summary>Where are my records stored?</summary>
+          <p>Both Free and Premium save records on your device. You can log, view and edit offline. Regular records and Calendar imports can sync through your own iCloud account. Daynary has no separate storage server.</p>
+        </details>
+        <details>
+          <summary>How do I move my records to a new device?</summary>
+          <p><strong>Keep your old device, app and records intact until you’ve checked the records you need on the new device.</strong> Deletions can sync to the new device too.</p>
+          <ol>
+            <li>Connect the old device to the internet and check Settings → iCloud Status in Daynary. If you see This Device Only, check iCloud settings on the old device first. Keep a separate copy of important information.</li>
+            <li>On the new device, sign in to iCloud with the same Apple Account and enable iCloud for Daynary.</li>
+            <li>Open Daynary on the new device. Compare recent entries and important dates on both devices.</li>
+          </ol>
+          <p>Only records that have synced to iCloud can transfer this way. “Available” doesn’t confirm a complete transfer. <a href="#contact-en">Contact us</a> if records are missing.</p>
+        </details>
+        <details>
+          <summary>How do I sync my iPhone and iPad?</summary>
+          <p>Use the same Apple Account for iCloud on both devices. You don’t need Premium.</p>
+          <ol>
+            <li>On each device, open Settings → your name → iCloud. Check that Daynary is enabled in the <a href="https://support.apple.com/en-us/118225">list of apps using iCloud</a>.</li>
+            <li>Connect both devices to the internet. In Daynary, check Settings → iCloud Status, then compare entries for the same date.</li>
+          </ol>
+          <p>“Available” means your iCloud account is accessible. It doesn’t confirm that syncing or a backup has finished. Apple Health imports and their copies don’t sync.</p>
+        </details>
+        <details>
+          <summary>What should I check if records aren’t syncing?</summary>
+          <p><strong>Keep the app and your records on both devices.</strong> Check these items in order.</p>
+          <ol>
+            <li>Open the same date on both devices. Check whether the missing entry came from Apple Health or is a copy of one of those entries. Those stay on one device.</li>
+            <li>Check iCloud Status in Daynary’s Settings. If it says Offline, reconnect to the internet. For This Device Only, check your iCloud sign-in, restrictions and iCloud settings for Daynary.</li>
+            <li>Check that both devices use the same Apple Account for iCloud. If you see Checking or iCloud Issue, check again later.</li>
+          </ol>
+          <p>Sync times vary even when the status is Available. If the problem continues, <a href="#contact-en">contact us</a> with the status on each device.</p>
+        </details>
+        <details>
+          <summary>How do sync, backups and exports differ?</summary>
+          <p>Sync carries changes and deletions across devices. A backup is a separate copy for recovery. <strong>Daynary can’t import exported files to restore your records.</strong></p>
+          <p>With Premium, go to Settings → Export Data. Choose CSV, JSON or PDF and a date range, then tap Create and Save File to keep a copy outside the app.</p>
+        </details>
+      </section>
+
+      <section class="questions" id="deletion-en">
+        <h3>Deleting data</h3>
+        <details>
+          <summary>What happens if I delete the app?</summary>
+          <p><strong>You’ll lose Apple Health imports and their copies.</strong> Other records saved only on this device may be unrecoverable. Keep a separate copy of any information you need first.</p>
+          <p>Deleting the app may leave records in iCloud. Those records may reappear when you use Daynary with the same iCloud account.</p>
+          <p>Deleting the app doesn’t cancel Premium. Use <a href="https://apps.apple.com/account/subscriptions">Apple’s subscription settings</a> to cancel.</p>
+        </details>
+
+        <section class="delete-steps" id="delete-data-en">
+          <h4>How do I delete all my data?</h4>
+          <p><strong>This can’t be undone.</strong> It removes activities, records, additional information, categories and day templates from this device, including imports and copies. Apple Health imports and their copies can’t be recovered because they’re excluded from sync and device backups.</p>
+          <p>Deletions of data synced through iCloud also reach your other devices. Timing varies. Keep a separate copy of any information you need before proceeding.</p>
+          <ol>
+            <li>In Daynary, open Settings → Delete All Data.</li>
+            <li>Review what will be deleted, then tap Continue to Delete.</li>
+            <li>At the final prompt, tap Delete All. Daynary returns to the introduction after deletion.</li>
+          </ol>
+          <p>This also resets Calendar selections and integration settings, Apple Health integration and import settings in Daynary, and activity reminders. Set up the integrations again to resume imports. See <a href="/daynary-web/privacy/#delete-en">what’s deleted and what remains</a>.</p>
         </section>
 
-        <section class="faq-item" id="delete-data">
-          <h2>すべてのデータを削除する</h2>
-          <p>アプリの「設定」→「すべてのデータを削除」から、Activity、記録、取り込み済み記録、追加情報、カテゴリー、テンプレートを削除できます。誤操作防止のため2段階の確認があります。</p>
-          <p>削除後はCalendarの連携設定・選択とHealthKitの連携確認状態もリセットされ、新しい取り込みは再設定するまで始まりません。iCloud利用時は削除内容もCloudKitを通じて端末間へ反映されますが、すべての端末への反映時刻は保証されません。</p>
-        </section>
+        <details>
+          <summary>Does disconnecting an integration delete imported records?</summary>
+          <p>Imported records stay in Daynary. To stop importing events, go to Settings → Calendar Import in Daynary and turn off Calendar Integration. For Apple Health, change Daynary’s read permissions in your device’s Settings or the Health app.</p>
+          <p>Delete All Data leaves system permissions in place. To resume imports or Health reads, set up Calendar Import or Apple Health again in Daynary’s Settings with Premium.</p>
+        </details>
+      </section>
 
-        <section class="faq-item">
-          <h2>アプリを削除した場合</h2>
-          <p>iCloudを利用していない端末内だけの記録は、アプリの削除後に復旧できない場合があります。CloudKitに残っている記録は、同じApple Accountで再インストールした後に戻る場合があります。アプリ削除だけではCloudKit上のデータ削除を保証しません。</p>
-        </section>
+      <section class="questions" id="premium-en">
+        <h3>Premium</h3>
+        <details>
+          <summary>What’s included in Free and Premium?</summary>
+          <p>Free lets you add, edit and search records, copy the previous day, add numbers or text and view basic statistics for 7 or 30 days.</p>
+          <p>Premium adds category creation and renaming, day templates, copying from other days, advanced search, longer reporting periods, detailed analysis, imports and exports. <a href="/daynary-web/en/#plans">Compare plans</a></p>
+        </details>
+        <details>
+          <summary>I paid for Premium. Why can’t I use it?</summary>
+          <p>First, open Settings in Daynary. Check whether Current Plan shows Premium or Free.</p>
+          <ol>
+            <li>If the purchase is pending approval, wait for it to complete. Check that the App Store is using the Apple Account you purchased with and that Daynary is active in <a href="https://apps.apple.com/account/subscriptions">Subscriptions</a>.</li>
+            <li>If your subscription is active but the app shows Free, connect to the internet and try About Premium → Restore Purchases.</li>
+          </ol>
+          <p>Don’t buy it again. If the problem continues, see <a href="https://support.apple.com/en-us/108096">Apple’s help with in-app purchases</a> or <a href="#contact-en">contact us</a>.</p>
+        </details>
+        <details>
+          <summary>How do I restore my purchase?</summary>
+          <p>Restore Purchases checks your Premium access with the App Store. <strong>It doesn’t restore activity records.</strong></p>
+          <ol>
+            <li>Sign in to the App Store with the Apple Account you purchased with. In Daynary, open Settings → About Premium.</li>
+            <li>Tap Restore Purchases. Read the result, then check Current Plan in Settings.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>How do I cancel my subscription?</summary>
+          <p>Turn off renewal through Apple. Deleting the app doesn’t cancel your subscription.</p>
+          <ol>
+            <li>Open <a href="https://apps.apple.com/account/subscriptions">Apple’s subscription settings</a> or go to Settings → your name → Subscriptions on your device.</li>
+            <li>Choose Daynary, tap Cancel Subscription and follow the prompts.</li>
+          </ol>
+          <p>Premium normally continues until the end of the paid period. If the subscription is missing, see <a href="https://support.apple.com/en-us/118428">Apple’s cancellation guide</a>.</p>
+        </details>
+        <details>
+          <summary>Will I keep my records after canceling?</summary>
+          <p>Yes. You can still view and edit your records and their additional information after Premium ends. Your records, including imports, activities, categories and day templates stay visible in the same storage location.</p>
+          <p>Premium-only features such as new imports and exports stop when the paid period ends. See <a href="/daynary-web/terms/#expiration-en">what happens when Premium ends</a>.</p>
+        </details>
+        <details>
+          <summary>How do I request a refund?</summary>
+          <p>Apple reviews refund requests. Approval isn’t guaranteed.</p>
+          <ol>
+            <li>Sign in to <a href="https://reportaproblem.apple.com/">Apple’s refund portal</a> with the Apple Account you purchased with.</li>
+            <li>Choose Request a refund, select a reason and continue. Select your Daynary purchase and submit the request.</li>
+          </ol>
+          <p>If you can’t find the charge, see <a href="https://support.apple.com/en-us/118223">Apple’s refund guide</a>.</p>
+        </details>
+      </section>
 
-        <section class="faq-item">
-          <h2>サブスクリプションを解約する</h2>
-          <p>Apple Accountの<a href="https://apps.apple.com/account/subscriptions">サブスクリプション管理</a>から解約できます。解約または失効しても既存の記録は削除・非表示になりません。</p>
-        </section>
-
-        <section class="faq-item" id="english" lang="en">
-          <h2>English support</h2>
-          <p>For support, email us with the app version, device model, iOS version, and steps to reproduce the issue. You do not need to include personal record content such as activity names or notes.</p>
-          <p>Ordinary records can sync through iCloud. <a href="/daynary-web/privacy/#health-en">HealthKit imports and their copies</a> stay on the importing device and are excluded from iCloud sync and device backups. Deleting the app removes them.</p>
-          <p>You can delete activities, records, imported records, additional information, categories, and templates from Settings → Delete All Data. Calendar integration settings and HealthKit integration state are reset so imports do not restart until you set them up again.</p>
-          <nav class="document-links" aria-label="More in English"><a href="/daynary-web/privacy/#english">Privacy Policy</a> <a href="/daynary-web/terms/#english">Terms of Use</a></nav>
-        </section>
-      </div>
-
-      <aside class="card contact-card">
-        <p class="eyebrow">Contact</p>
-        <h2>メールで問い合わせ</h2>
-        <p>通常のメールアプリが開きます。</p>
-        <a class="button primary" href="mailto:daynary.app@gmail.com">daynary.app@gmail.com</a>
-      </aside>
-    </div>
+      <section class="contact-card" id="contact-en">
+        <h3>Contact us</h3>
+        <p>To report a problem, include the Daynary version shown under Settings → Version, your device model, iOS or iPadOS version, what you did and what happened.</p>
+        <p>You don’t need to share activity names, notes or other personal record content.</p>
+        <a class="button" href="mailto:daynary.app@gmail.com">daynary.app@gmail.com</a>
+      </section>
+      <nav class="document-links" aria-label="More in English"><a href="/daynary-web/privacy/#english">Privacy Policy</a> <a href="/daynary-web/terms/#english">Terms of Use</a></nav>
+    </section>
   </main>
 
   <footer class="site-footer">
