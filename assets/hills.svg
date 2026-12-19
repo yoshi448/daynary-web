@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 740">
+  <defs>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#f6b566"/><stop offset="1" stop-color="#ffda9f"/>
+    </linearGradient>
+    <linearGradient id="far" x2="0" y2="1">
+      <stop stop-color="#eab696"/><stop offset="1" stop-color="#fcebd6"/>
+    </linearGradient>
+    <linearGradient id="hill" x2="0.9" y2="0.2">
+      <stop stop-color="#dddcc0"/><stop offset="1" stop-color="#b5c09d"/>
+    </linearGradient>
+    <linearGradient id="field" x2="0.2" y2="1">
+      <stop stop-color="#879a7a"/><stop offset="1" stop-color="#b3bc93"/>
+    </linearGradient>
+    <g id="tree">
+      <path d="M0 0v-42" stroke="#475e51" stroke-width="2"/>
+      <path d="M-1-10C-14-10-9-34-6-46Q0-80 6-46C9-31 13-10-1-10Z"/>
+    </g>
+    <g id="grove">
+      <use xlink:href="#tree" x="13" y="-5" fill="#728666"/>
+      <use xlink:href="#tree" transform="translate(31 -1) scale(.8)" fill="#576f5c"/>
+      <use xlink:href="#tree" transform="translate(44 1) scale(.55)" fill="#81936f"/>
+    </g>
+    <g id="house">
+      <path fill="#f9eed6" d="M0 0v-21l12-12 13 12V0Z"/>
+      <path fill="#e0c6a3" d="M25 0v-21h32V0Z"/>
+      <path fill="#ac6547" d="m-3-20 14-15h33l16 15H24L12-32 1-20Z"/>
+      <path fill="#75675a" d="M10 0v-11h6V0m16-9v-6h5v6m10 0v-6h5v6"/>
+    </g>
+  </defs>
+  <circle cx="1342" cy="232" r="88" fill="url(#sun)"/>
+  <g fill="#fffaf1">
+    <path d="M1264 257c14-3 22-6 36-6 8-15 37-26 58-7 15-4 24-1 30 4 26-2 40 3 57 9Z"/>
+    <path d="M1370 271q50-8 135 0Zm-195 8q54-8 105 0Z"/>
+    <path d="M759 344q16-9 42-7 19-25 47-5 29-3 45 12Z"/>
+  </g>
+  <g fill="none" stroke="#87644b" stroke-width="2.2" stroke-linecap="round">
+    <path d="M827 221q11 0 17 8 4-10 14-13m10 25q8-1 12 5 3-7 10-9m-90 22q6 0 10 5 2-7 9-9"/>
+  </g>
+  <path fill="#f7debf" d="M0 558q51 7 124 57c162 100 410 42 571-14 128-44 175-133 274-133 111 0 192-77 287-109 95-32 133 43 214 6 47-22 97-56 130-55v430H0Z"/>
+  <path fill="url(#far)" d="M0 740v-98q130-36 293 13c156 47 297-9 439-81 102-52 200-138 303-130s202 25 326-12 154-80 239-67v375Z"/>
+  <path fill="#e2c5a6" d="M353 740c190-143 360-97 538-167 149-59 264-71 362-91 133-26 237-97 347-53v311Z"/>
+  <path fill="#c5c9b0" d="M650 740c123-186 253-124 423-181 124-42 162-65 267-54 122 13 189-49 260-60v295Z"/>
+  <path fill="url(#hill)" d="M0 740V608q39-7 104 9c87 20 169 69 346 64 213-6 265-91 415-109 132-16 324 50 478-1 86-29 169-75 257-76v245Z"/>
+  <path fill="#99a78c" d="M920 740c163-165 315-123 470-172 100-32 161-60 210-47v219Z"/>
+  <use xlink:href="#grove" transform="translate(1266 601) scale(.85)"/>
+  <use xlink:href="#house" transform="translate(1322 599) scale(.83)"/>
+  <use xlink:href="#house" transform="translate(1376 596) scale(.57)"/>
+  <use xlink:href="#tree" x="1421" y="595" fill="#718467"/>
+  <path fill="#e8cf9a" d="M460 740c135-77 269-110 419-103 275 12 402-79 609-39l112 50v92Z"/>
+  <path fill="#daba80" d="M703 740c130-45 240-65 449-94 160-22 241-67 448-42v136Z"/>
+  <use xlink:href="#grove" transform="translate(1506 589) scale(1.67)"/>
+  <use xlink:href="#tree" transform="translate(1490 595) scale(.95)" fill="#617a62"/>
+  <path fill="url(#field)" d="M0 740V635c167 5 302 80 528 71 113-5 245-68 423-53 357 31 489-87 649-82v169Z"/>
+  <path fill="#f5dfa9" d="M1303 740c183-86-44-73 127-137-139 65 71 52-80 137Z"/>
+  <use xlink:href="#grove" transform="translate(39 700) scale(1.5)"/>
+  <use xlink:href="#tree" transform="translate(134 698) scale(.69)" fill="#7e926e"/>
+  <path fill="#687f64" d="M0 740v-74c87 8 232 70 478 74Zm1600 0h-230c105-56 163-82 230-93Z"/>
+</svg>

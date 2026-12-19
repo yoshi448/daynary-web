@@ -1,36 +1,68 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Daynaryのサポート、問い合わせ、データ削除、iCloud、サブスクリプションに関するFAQ。">
-  <meta name="theme-color" content="#26734d">
-  <link rel="canonical" href="https://yoshi448.github.io/daynary-web/support/">
-  <link rel="stylesheet" href="../assets/styles.css">
   <title>サポート — Daynary</title>
+  <meta name="description" content="Daynaryのサポート、問い合わせ、データ削除、iCloud、サブスクリプションに関するFAQ。">
+  <meta name="theme-color" content="#faf7f1">
+  <link rel="canonical" href="https://yoshi448.github.io/daynary-web/support/">
+  <link rel="alternate" hreflang="ja" href="https://yoshi448.github.io/daynary-web/support/">
+  <link rel="alternate" hreflang="en" href="https://yoshi448.github.io/daynary-web/support/">
+  <link rel="alternate" hreflang="x-default" href="https://yoshi448.github.io/daynary-web/support/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Daynary">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="サポート — Daynary">
+  <meta property="og:description" content="Daynaryのサポート、問い合わせ、データ削除、iCloud、サブスクリプションに関するFAQ。">
+  <meta property="og:url" content="https://yoshi448.github.io/daynary-web/support/">
+  <meta property="og:image" content="https://yoshi448.github.io/daynary-web/assets/share-ja.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Daynaryで一日の行動を記録したタイムライン">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/daynary-web/assets/icon.png">
+  <link rel="stylesheet" href="/daynary-web/assets/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">本文へ移動</a>
   <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="../" aria-label="Daynary ホーム">
-        <span class="brand-mark" aria-hidden="true">D</span><span>Daynary</span>
-      </a>
-      <nav class="site-nav" aria-label="主要ナビゲーション">
-        <a href="../privacy/">プライバシー</a>
-        <a href="../terms/">利用規約</a>
-        <a href="./" aria-current="page">サポート</a>
+    <div class="wrap topbar">
+      <a class="brand" href="/daynary-web/"><img src="/daynary-web/assets/icon.png" width="40" height="40" alt="">Daynary</a>
+      <nav class="sections" aria-label="サイト内">
+        <a href="/daynary-web/#how">使い方</a>
+        <a href="/daynary-web/#guides">用途別ガイド</a>
+        <a href="/daynary-web/#plans">プラン</a>
+        <a href="/daynary-web/#faq">よくある質問</a>
       </nav>
+      <a class="language" href="/daynary-web/support/#english" lang="en" hreflang="en"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#globe"/></svg>English</a>
+      <details class="menu">
+        <summary aria-label="メニュー"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#menu"/></svg></summary>
+        <nav aria-label="メニュー">
+          <a href="/daynary-web/#how">使い方</a>
+          <a href="/daynary-web/#guides">用途別ガイド</a>
+          <a href="/daynary-web/#plans">プラン</a>
+          <a href="/daynary-web/#faq">よくある質問</a>
+          <a href="/daynary-web/privacy/">プライバシーポリシー</a>
+          <a href="/daynary-web/terms/">利用規約</a>
+          <a href="/daynary-web/support/">サポート</a>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <main class="page">
+  <main id="main" class="wrap page">
     <header class="support-header">
       <p class="eyebrow">Support</p>
       <h1>Daynary サポート</h1>
       <p class="lead">よくある質問と、データ・サブスクリプションを管理する方法を案内します。</p>
+      <nav class="language-nav" aria-label="言語内リンク">
+        <a href="#japanese">日本語</a>
+        <a href="#english" lang="en">English</a>
+      </nav>
     </header>
 
-    <div class="support-layout">
+    <div class="support-layout" id="japanese">
       <div>
         <section class="faq-item">
           <h2>問い合わせる</h2>
@@ -40,6 +72,7 @@
         <section class="faq-item">
           <h2>記録はどこに保存されますか？</h2>
           <p>記録は端末上の永続SwiftData storeへ保存されます。iCloudを利用できる場合は、ユーザー自身のprivate CloudKit databaseを通じて端末間同期します。Daynary独自の保存・同期サーバーは使用しません。</p>
+          <p>ただし、<a href="/daynary-web/privacy/#health-ja">HealthKitから取り込んだ記録とそのコピー</a>は取り込んだ端末だけに保存され、iCloud同期と端末バックアップの対象外です。アプリを削除すると失われます。</p>
         </section>
 
         <section class="faq-item" id="delete-data">
@@ -58,10 +91,12 @@
           <p>Apple Accountの<a href="https://apps.apple.com/account/subscriptions">サブスクリプション管理</a>から解約できます。解約または失効しても既存の記録は削除・非表示になりません。</p>
         </section>
 
-        <section class="faq-item">
+        <section class="faq-item" id="english" lang="en">
           <h2>English support</h2>
           <p>For support, email us with the app version, device model, iOS version, and steps to reproduce the issue. You do not need to include personal record content such as activity names or notes.</p>
+          <p>Ordinary records can sync through iCloud. <a href="/daynary-web/privacy/#health-en">HealthKit imports and their copies</a> stay on the importing device and are excluded from iCloud sync and device backups. Deleting the app removes them.</p>
           <p>You can delete activities, records, imported records, additional information, categories, and templates from Settings → Delete All Data. Calendar integration settings and HealthKit integration state are reset so imports do not restart until you set them up again.</p>
+          <nav class="document-links" aria-label="More in English"><a href="/daynary-web/privacy/#english">Privacy Policy</a> <a href="/daynary-web/terms/#english">Terms of Use</a></nav>
         </section>
       </div>
 
@@ -75,11 +110,16 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
-      <span>© 2026 Daynary</span>
-      <nav class="footer-links" aria-label="フッターナビゲーション">
-        <a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="./">Support</a>
+    <div class="wrap">
+      <a class="brand" href="/daynary-web/"><img src="/daynary-web/assets/icon.png" width="40" height="40" alt="">Daynary</a>
+      <nav aria-label="フッター">
+        <a href="/daynary-web/privacy/">プライバシーポリシー</a>
+        <a href="/daynary-web/terms/">利用規約</a>
+        <a href="/daynary-web/support/">サポート</a>
+        <a href="/daynary-web/en/" lang="en">Daynary in English</a>
+        <a href="mailto:daynary.app@gmail.com">daynary.app@gmail.com</a>
       </nav>
+      <small>© 2026 Daynary</small>
     </div>
   </footer>
 </body>

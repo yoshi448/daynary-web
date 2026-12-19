@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>何に時間を使っているか調べる方法 | Daynary</title>
+  <meta name="description" content="7日間の記録を集計して、行動ごとの時間と未記録の時間を区別する方法。Daynaryの基本統計を使い、時間が重なる場合の読み方も説明します。">
+  <meta name="theme-color" content="#faf7f1">
+  <link rel="canonical" href="https://yoshi448.github.io/daynary-web/guides/where-time-goes/">
+  <link rel="alternate" hreflang="ja" href="https://yoshi448.github.io/daynary-web/guides/where-time-goes/">
+  <link rel="alternate" hreflang="en" href="https://yoshi448.github.io/daynary-web/en/guides/where-time-goes/">
+  <link rel="alternate" hreflang="x-default" href="https://yoshi448.github.io/daynary-web/guides/where-time-goes/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Daynary">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="何に時間を使っているか調べる方法 | Daynary">
+  <meta property="og:description" content="7日間の記録を集計して、行動ごとの時間と未記録の時間を区別する方法。Daynaryの基本統計を使い、時間が重なる場合の読み方も説明します。">
+  <meta property="og:url" content="https://yoshi448.github.io/daynary-web/guides/where-time-goes/">
+  <meta property="og:image" content="https://yoshi448.github.io/daynary-web/assets/share-ja.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Daynaryで一日の行動を記録したタイムライン">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/daynary-web/assets/icon.png">
+  <link rel="stylesheet" href="/daynary-web/assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="/daynary-web/"><img src="/daynary-web/assets/icon.png" width="40" height="40" alt="">Daynary</a>
+      <nav class="sections" aria-label="サイト内">
+        <a href="/daynary-web/#how">使い方</a>
+        <a href="/daynary-web/#guides">用途別ガイド</a>
+        <a href="/daynary-web/#plans">プラン</a>
+        <a href="/daynary-web/#faq">よくある質問</a>
+      </nav>
+      <a class="language" href="/daynary-web/en/guides/where-time-goes/" lang="en" hreflang="en"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#globe"/></svg>English</a>
+      <details class="menu">
+        <summary aria-label="メニュー"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#menu"/></svg></summary>
+        <nav aria-label="メニュー">
+          <a href="/daynary-web/#how">使い方</a>
+          <a href="/daynary-web/#guides">用途別ガイド</a>
+          <a href="/daynary-web/#plans">プラン</a>
+          <a href="/daynary-web/#faq">よくある質問</a>
+          <a href="/daynary-web/privacy/">プライバシーポリシー</a>
+          <a href="/daynary-web/terms/">利用規約</a>
+          <a href="/daynary-web/support/">サポート</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="guide">
+    <article>
+      <div class="band">
+        <div class="wrap guide-top">
+          <header>
+            <a class="back" href="/daynary-web/#guides"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#arrow"/></svg>用途別ガイド</a>
+            <h1>何に時間を<wbr>使っているか<wbr>調べる方法</h1>
+            <p class="lead">一週間だけ、知りたい行動に開始・終了時刻を入れます。7日後に、時間が長かった行動と、記録が抜けている時間帯を両方確認しましょう。割合を出すときは、何時間分の記録があるかが大切です。</p>
+          </header>
+          <figure class="example">
+            <figcaption><span class="symbol chart"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#chart"/></svg></span>記録例 · 7日間で28時間</figcaption>
+            <ul class="bars">
+              <li>仕事<strong>18時間</strong><meter min="0" max="28" value="18" aria-label="仕事">18/28</meter></li>
+              <li>通勤<strong>5時間</strong><meter min="0" max="28" value="5" aria-label="通勤">5/28</meter></li>
+              <li>読書<strong>3時間</strong><meter min="0" max="28" value="3" aria-label="読書">3/28</meter></li>
+              <li>運動<strong>2時間</strong><meter min="0" max="28" value="2" aria-label="運動">2/28</meter></li>
+            </ul>
+            <p class="fine">時間の重なりがなく、各日24時間とした例。仕事は記録した28時間の約64%です。</p>
+          </figure>
+          <a class="jump guide-store" href="https://apps.apple.com/app/id6807365304">
+            <img src="/daynary-web/assets/icon.png" width="36" height="36" alt="">
+            <span>DaynaryをApp Storeで見る<small>iPhone・iPadの行動記録アプリ</small></span>
+            <svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#arrow"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="wrap reading">
+        <div class="prose">
+          <h2>7日間の内訳を読む</h2>
+          <ol>
+            <li><strong>調べたいことに合わせて名前をそろえる</strong><p>通勤と読書のどちらに時間を使ったか知りたいなら、別々の行動にします。「記録」の＋から、毎回同じ名前の行動を選んで開始と終了を保存します。</p></li>
+            <li><strong>同じ期間で長さを比べる</strong><p>「統計」→「サマリー」で「7日」を選びます。「行動ごとの時間」で上位を確認し、続きがあれば一覧を開きます。この例では通勤が読書より2時間長くなっています。</p></li>
+            <li><strong>短い日の棒を開いてみる</strong><p>「日別の記録」のグラフから詳細へ進み、気になる日を選びます。「1日の記録と空白」で、抜けている時間帯や重なりを確かめます。</p></li>
+          </ol>
+          <h2>残りの140時間は何の時間？</h2>
+          <p>7日間の168時間から28時間を引くと140時間です。睡眠や食事を記録していなければ、それもこの中に含まれます。「一週間の64%を仕事に使った」とは言えません。</p>
+          <p>電車で30分読書したとき、通勤と読書の両方に30分ずつ入れると、行動別の合計は60分になります。「1日の記録と空白」で埋まるのは30分です。重なりがある週の空白は、行動の合計を引くだけでは求められません。</p>
+        </div>
+        <aside class="scope">
+          <h2>無料とPremiumの違い</h2>
+          <dl>
+            <dt>無料</dt>
+            <dd>7日・30日のサマリー、行動ごとの時間、日別の記録と空白を確認できます。</dd>
+            <dt>Premium</dt>
+            <dd>任意の期間を指定したり、自分の記録で複数の行動の推移を比較したりできます。この例の割合は手計算です。</dd>
+          </dl>
+          <a class="jump" href="/daynary-web/#plans">プランを比較する<svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#arrow"/></svg></a>
+          <a class="badge" href="https://apps.apple.com/app/id6807365304"><img src="/daynary-web/assets/app-store-ja.svg" width="109" height="40" alt="App StoreでDaynaryをダウンロード"></a>
+        </aside>
+      </div>
+    </article>
+
+    <section class="wrap related">
+      <h2>あわせて読みたいガイド</h2>
+      <ul class="guide-list">
+          <li><a href="/daynary-web/guides/time-tracking-without-timer/"><span class="symbol clock"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#clock"/></svg></span><span>タイマーを使わずに<wbr>時間を記録する方法</span><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#arrow"/></svg></a></li>
+          <li><a href="/daynary-web/guides/daily-routine/"><span class="symbol sun"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#sun"/></svg></span><span>毎日の生活リズムを<wbr>可視化する方法</span><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#arrow"/></svg></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="/daynary-web/"><img src="/daynary-web/assets/icon.png" width="40" height="40" alt="">Daynary</a>
+      <nav aria-label="フッター">
+        <a href="/daynary-web/privacy/">プライバシーポリシー</a>
+        <a href="/daynary-web/terms/">利用規約</a>
+        <a href="/daynary-web/support/">サポート</a>
+        <a href="mailto:daynary.app@gmail.com">daynary.app@gmail.com</a>
+      </nav>
+      <small>© 2026 Daynary</small>
+    </div>
+  </footer>
+</body>
+</html>
