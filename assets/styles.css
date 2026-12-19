@@ -304,16 +304,13 @@ summary::-webkit-details-marker { display: none; }
 .policy-table th, .policy-table td { border-bottom: 1px solid var(--rule); vertical-align: top; padding-block: 14px; }
 .policy-table th[scope="rowgroup"] { padding: 10px 14px; background: var(--paper); color: var(--accent); }
 .policy-table th[scope="row"] { width: 7em; padding-right: 12px; color: var(--ink); }
-.policy-table ul { padding-left: 1.2em; }
-.policy-table li::marker { color: var(--accent); }
-.policy-table li + li { margin-top: 8px; }
 .policy-links { margin-top: 8px; list-style: none; }
 .policy-links a { display: inline-flex; min-height: 44px; align-items: center; }
 @media (max-width: 680px) {
   .privacy { padding-top: 20px; }
   .policy-summary > div { grid-template-columns: 1fr; padding-block: 12px; }
   .privacy h3 { font-size: 1.25rem; }
-  .policy-table th[scope="row"] { width: min(5.2em, 45%); padding-right: 8px; }
+  .policy-table th[scope="row"] { width: 5.2em; padding-right: 8px; }
   .policy-table { font-size: .96rem; line-height: 1.6; }
 }
 

@@ -107,65 +107,51 @@
 
         <h3 id="analytics-ja">5. 情報の共有とアプリの品質改善</h3>
         <h4>記録内容の保護</h4>
-        <p>行動名や項目名、入力した値、メモ、生活記録の正確な日時は、アプリ独自の分析イベントやその付加情報、クラッシュログに含めません。ヘルスケアやカレンダーから取り込んだ内容、Apple Accountの識別情報も同様です。</p>
-        <p>端末の動作ログにも、記録内容や個々のデータを区別するID（UUID）を書き込みません。</p>
+        <p>行動名・項目名、入力値、メモ、記録の正確な日時は、独自の分析イベントや付加情報、クラッシュログに含めません。ヘルスケア・カレンダーの取り込み内容とApple AccountのIDも同様です。</p>
+        <p>端末の動作ログにも記録内容やデータごとのID（UUID）を残しません。</p>
 
         <h4>利用状況の分析と不具合の調査</h4>
-        <p>アプリは初回起動時から、GoogleのFirebaseを使って利用状況を分析し、不具合の原因を調べます。操作に関する情報は、あらかじめ決めた区分で送信します。</p>
         <table class="policy-table">
-          <caption>Googleに送る情報と利用目的</caption>
+          <caption>初回起動時からGoogleに送る情報</caption>
           <tbody>
             <tr><th scope="rowgroup" colspan="2">Firebase Analytics</th></tr>
             <tr>
               <th scope="row">送る情報</th>
-              <td>
-                <ul>
-                  <li>画面の閲覧や操作の流れ、表示時間の範囲（正確な秒数は含みません）</li>
-                  <li>機能を使った回数や日数、設定・権限の状態、追加項目の種類と件数の範囲</li>
-                  <li>操作の成否と失敗の種類</li>
-                  <li>利用プラン（無料・Premium）、購入・復元の結果、更新や無料試用から有料への移行</li>
-                  <li>アプリ・端末・OSの情報と、インストールごとに割り当てるID（アプリインスタンス識別子）</li>
-                </ul>
-              </td>
+              <td>機能の利用・設定状況、利用時間、購入・契約状況、アプリ・端末・OS情報、インストールごとのID</td>
             </tr>
             <tr>
               <th scope="row">目的</th>
-              <td>操作しづらい箇所を見つけて機能を改善し、購入や更新の状況を把握するためです。</td>
+              <td>使いやすさの改善、購入・更新状況の把握</td>
             </tr>
           </tbody>
           <tbody>
             <tr><th scope="rowgroup" colspan="2">Firebase Crashlytics</th></tr>
             <tr>
               <th scope="row">送る情報</th>
-              <td>アプリが異常終了したときの診断情報（処理の流れを示すスタックトレースなど）と、端末・OSの情報</td>
+              <td>クラッシュの診断情報、端末・OS情報、インストールごとのID</td>
             </tr>
             <tr>
               <th scope="row">目的</th>
-              <td>不具合の原因を調べて修正するためです。</td>
+              <td>不具合の原因と影響範囲の把握、修正</td>
             </tr>
           </tbody>
         </table>
-        <p>購入の計測には、Appleが検証した実際の取引情報を使います。カード番号などの決済情報は含みません。</p>
-        <p>通知が実際に届いたか、レビュー依頼が表示されたか、評価やレビューを投稿したかは計測しません。</p>
-
-        <h4>広告とデータ販売について</h4>
-        <p>記録内容を広告、マーケティング、データ販売に利用しません。解析データも広告やデータ販売に利用しません。Firebase Analyticsでは、広告識別子（IDFA）とアプリ提供元ごとの端末識別子（IDFV）の収集を無効にしています。</p>
-
-        <h4>Googleのプライバシー情報</h4>
+        <p>購入の計測にはAppleが検証した取引を使い、カード番号などの決済情報は含めません。</p>
+        <p>記録内容や解析データは広告に使わず、販売もしません。記録内容はマーケティングにも使いません。Firebase Analyticsでは広告ID（IDFA）と提供元別の端末ID（IDFV）の収集を無効にしています。</p>
         <ul class="policy-links">
-          <li><a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによるサイトやアプリの情報の利用</a></li>
-          <li><a href="https://firebase.google.com/support/privacy?hl=ja">Firebaseのプライバシーとセキュリティ</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによる情報の利用</a></li>
+          <li><a href="https://firebase.google.com/support/privacy?hl=ja">Firebaseのプライバシー情報</a></li>
         </ul>
 
-        <h4>データの書き出しと共有</h4>
-        <p>CSV・JSON・PDFに書き出したデータは、ご自身で保存先や共有先を選んだ場合にだけアプリの外に渡されます。その後の取り扱いは、選んだサービスの方針に従います。</p>
+        <h4>書き出しと共有</h4>
+        <p>CSV・JSON・PDFは、ご自身で選んだ保存先や共有先にだけ渡します。共有後はそのサービスの方針が適用されます。</p>
 
         <h3 id="delete-ja">6. 記録の保管と削除</h3>
         <p>保存した記録は、ご自身で削除するまで端末に残ります。空き容量を増やすために自動で削除することはありません。記録はアプリ内から1件ずつ削除できます。</p>
         <h4>「すべてのデータを削除」を使うとき</h4>
         <p>Daynaryの「設定」から「すべてのデータを削除」を選ぶと、端末に保存された行動、記録、追加情報、カテゴリー、テンプレートを削除します。ヘルスケアから取り込んだ記録とそのコピーも対象です。iCloudを利用している場合、同期対象の記録の削除はほかの端末にも反映されますが、すべての端末に反映される時刻は保証されません。</p>
         <p>削除が完了すると、カレンダーの選択と連携設定、アプリ内のヘルスケア連携と取り込み状態をリセットし、端末内の通知設定と予約も解除します。初期カテゴリーだけを作り直し、ご自身で追加したカテゴリーや初期アクティビティは自動復元しません。</p>
-        <p>この操作の対象はDaynaryに保存したデータと設定です。すでにGoogleに送信した解析データを削除する操作ではありません。</p>
+        <p>この操作では、すでにGoogleへ送信した利用状況・購入計測データやクラッシュ報告は削除されません。</p>
         <h4>アプリを削除するとき</h4>
         <p>ヘルスケアから取り込んだ記録とそのコピーは失われます。iCloudに残る通常の記録は、アプリを再インストールしたときに戻る場合があります。</p>
 
@@ -231,65 +217,51 @@
 
         <h3 id="analytics-en">5. Data sharing and app improvements</h3>
         <h4>How we protect your records</h4>
-        <p>We keep your record contents out of our custom analytics events, the details sent with them and crash logs. This includes activity and field names, values you enter, notes, and the exact dates and times of your records. We also exclude data imported from Apple Health or Calendar and your Apple Account ID.</p>
-        <p>Daynary keeps record contents and unique data identifiers (UUIDs) out of your device’s system logs.</p>
+        <p>Our custom analytics events, event details and crash logs exclude activity and field names, notes, entered values and exact record dates and times. We also exclude Apple Health and Calendar imports and your Apple Account ID.</p>
+        <p>Daynary keeps record contents and unique data IDs (UUIDs) out of your device’s system logs.</p>
 
-        <h4>Understanding usage and investigating crashes</h4>
-        <p>From the first time you open Daynary, we use Google’s Firebase services to analyze usage and investigate crashes. We use predefined categories to report how you interact with the app.</p>
+        <h4>Usage analytics and crash reports</h4>
         <table class="policy-table">
-          <caption>What we send to Google and why</caption>
+          <caption>Data sent to Google from the first launch</caption>
           <tbody>
             <tr><th scope="rowgroup" colspan="2">Firebase Analytics</th></tr>
             <tr>
               <th scope="row">Data</th>
-              <td>
-                <ul>
-                  <li>Which screens you view, what you do there and how long you stay (in ranges, without exact seconds)</li>
-                  <li>How often and on how many days you use features, your settings and permissions, field types and field counts grouped into ranges</li>
-                  <li>Whether actions succeed and what kinds of errors occur</li>
-                  <li>Your plan (Free or Premium), purchase and restore results, renewals and conversions from a free trial to a paid subscription</li>
-                  <li>App, device and operating system details, plus an app instance ID that distinguishes one installation from another</li>
-                </ul>
-              </td>
+              <td>Feature use and settings, app usage time, purchase and subscription status, app, device and OS details, and an app installation ID</td>
             </tr>
             <tr>
               <th scope="row">Purpose</th>
-              <td>To find where people have trouble using the app, improve features and understand purchases and renewals.</td>
+              <td>Improve ease of use and track purchases and renewals</td>
             </tr>
           </tbody>
           <tbody>
             <tr><th scope="rowgroup" colspan="2">Firebase Crashlytics</th></tr>
             <tr>
               <th scope="row">Data</th>
-              <td>Crash diagnostics, including a stack trace showing what the app was doing when it crashed, and details about your device and operating system</td>
+              <td>Crash diagnostics, device and OS details, and app installation IDs</td>
             </tr>
             <tr>
               <th scope="row">Purpose</th>
-              <td>To identify the causes of crashes and fix them.</td>
+              <td>Find and fix the cause of crashes and assess how many installations are affected</td>
             </tr>
           </tbody>
         </table>
-        <p>We measure purchases using actual App Store transactions verified by Apple. This excludes your card number and other payment details.</p>
-        <p>We don’t measure whether notifications arrive, whether a review prompt appears or whether you submit a rating or review.</p>
-
-        <h4>Advertising and data sales</h4>
-        <p>We don’t use your records for advertising, marketing or data sales. We don’t sell analytics data or use it for advertising. Firebase Analytics is configured to disable collection of the advertising identifier (IDFA) and the device identifier for the app vendor (IDFV).</p>
-
-        <h4>Google’s privacy information</h4>
+        <p>Purchase analytics use Apple-verified transactions and exclude card numbers and other payment details.</p>
+        <p>We don’t sell records or analytics data or use either for advertising. We don’t use records for marketing. We disable collection of advertising IDs (IDFA) and vendor IDs (IDFV) in Firebase Analytics.</p>
         <ul class="policy-links">
-          <li><a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from sites and apps</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses data</a></li>
           <li><a href="https://firebase.google.com/support/privacy?hl=en">Privacy and security in Firebase</a></li>
         </ul>
 
-        <h4>Exporting and sharing your records</h4>
-        <p>CSV, JSON and PDF exports leave the app only when you choose where to save them or whom to share them with. The service you choose determines how it handles the data after that.</p>
+        <h4>Exporting and sharing records</h4>
+        <p>CSV, JSON and PDF files go only where you choose to save or share them. The receiving service’s policies then apply.</p>
 
         <h3 id="delete-en">6. Keeping and deleting records</h3>
         <p>Daynary keeps records on your device until you delete them. It never removes them automatically to free up space. You can delete individual entries in the app.</p>
         <h4>Using Delete All Data</h4>
         <p>In Daynary, choose Settings → Delete All Data to remove activities, records, additional fields, categories and templates from your device. This includes Apple Health imports and their copies. If you use iCloud, deletions of synced records also reach your other devices. We can’t guarantee when every device will reflect the changes.</p>
         <p>Once deletion is complete, Daynary clears your calendar selections and resets connection and import settings for Calendar and Apple Health. It also clears reminder settings and scheduled notifications on the device. Only the default categories are recreated. Daynary doesn’t automatically restore your custom categories or starter activities.</p>
-        <p>This action applies to your data and settings in Daynary. It doesn’t delete analytics data already sent to Google.</p>
+        <p>This doesn’t delete usage and purchase analytics or crash reports already sent to Google.</p>
         <h4>Deleting the app</h4>
         <p>Deleting the app removes Apple Health imports and their copies from the device. Regular records still in iCloud may return when you reinstall Daynary.</p>
 
