@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>タイマーを使わずに時間を記録する方法 | Daynary</title>
+  <meta name="description" content="タイマーを押し忘れた作業を、通話履歴やファイルの保存時刻から夜に思い出し、Daynaryで休憩を除いて入力し直す方法です。">
+  <meta name="theme-color" content="#faf7f1">
+  <link rel="canonical" href="https://yoshi448.github.io/daynary-web/guides/time-tracking-without-timer/">
+  <link rel="alternate" hreflang="ja" href="https://yoshi448.github.io/daynary-web/guides/time-tracking-without-timer/">
+  <link rel="alternate" hreflang="en" href="https://yoshi448.github.io/daynary-web/en/guides/time-tracking-without-timer/">
+  <link rel="alternate" hreflang="x-default" href="https://yoshi448.github.io/daynary-web/guides/time-tracking-without-timer/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Daynary">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="タイマーを使わずに時間を記録する方法 | Daynary">
+  <meta property="og:description" content="タイマーを押し忘れた作業を、通話履歴やファイルの保存時刻から夜に思い出し、Daynaryで休憩を除いて入力し直す方法です。">
+  <meta property="og:url" content="https://yoshi448.github.io/daynary-web/guides/time-tracking-without-timer/">
+  <meta property="og:image" content="https://yoshi448.github.io/daynary-web/assets/share-ja.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Daynaryで一日の行動を記録したタイムライン">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/daynary-web/assets/icon.png">
+  <link rel="stylesheet" href="/daynary-web/assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="/daynary-web/"><img src="/daynary-web/assets/icon.png" width="40" height="40" alt="">Daynary</a>
+      <nav class="sections" aria-label="サイト内">
+        <a href="/daynary-web/#how">使い方</a>
+        <a href="/daynary-web/#guides">用途別ガイド</a>
+        <a href="/daynary-web/#plans">プラン</a>
+        <a href="/daynary-web/#faq">よくある質問</a>
+      </nav>
+      <a class="language" href="/daynary-web/en/guides/time-tracking-without-timer/" lang="en" hreflang="en"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#globe"/></svg>English</a>
+      <details class="menu">
+        <summary aria-label="メニュー"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#menu"/></svg></summary>
+        <nav aria-label="メニュー">
+          <a href="/daynary-web/#how">使い方</a>
+          <a href="/daynary-web/#guides">用途別ガイド</a>
+          <a href="/daynary-web/#plans">プラン</a>
+          <a href="/daynary-web/#faq">よくある質問</a>
+          <a href="/daynary-web/privacy/">プライバシーポリシー</a>
+          <a href="/daynary-web/terms/">利用規約</a>
+          <a href="/daynary-web/support/">サポート</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="guide">
+    <article>
+      <div class="band">
+        <div class="wrap guide-top">
+          <header>
+            <a class="back" href="/daynary-web/#guides"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#arrow"/></svg>用途別ガイド</a>
+            <h1>タイマーを使わずに<wbr>時間を記録する方法</h1>
+            <p class="lead">作業の始まりと終わりに近い手がかりを探し、夜に開始・終了時刻をまとめて入力します。途中で別のことをした時間がわかったら、作業をその前後の2件に分けます。</p>
+          </header>
+          <figure class="example">
+            <figcaption><span class="symbol clock"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#clock"/></svg></span>修正例 · 資料作成</figcaption>
+            <p class="estimate">最初の見積もり <strong>14:00–16:00 · 2時間</strong></p>
+            <div class="split-time" aria-hidden="true"><i></i><i></i><i></i></div>
+            <ol class="entries">
+              <li class="blue"><span>14:00–14:40</span><strong>資料作成 40分</strong></li>
+              <li class="peach"><span>14:40–15:00</span><strong>通話 20分</strong></li>
+              <li class="blue"><span>15:00–16:00</span><strong>資料作成 60分</strong></li>
+            </ol>
+            <p class="fine">修正後の資料作成は1時間40分。通話を別の行動として残した例です。</p>
+          </figure>
+        </div>
+      </div>
+      <div class="wrap reading">
+        <div class="prose">
+          <h2>夜のうちに作業時間を復元する</h2>
+          <ol>
+            <li><strong>時刻の根拠を二つ探す</strong><p>例えば14時の会議終了と16時の資料送信です。通話履歴や送信済みメールは自分で確認します。Daynaryに読み込ませる必要はありません。</p></li>
+            <li><strong>まず大まかな枠を残す</strong><p>「記録」で作業した日を選び、＋から「資料作成」を14:00〜16:00で保存します。曖昧ならメモに「会議後から。開始は概算」と残します。</p></li>
+            <li><strong>中断がわかったら元の記録を短くする</strong><p>14:40から20分の通話を思い出したら、タイムラインで「資料作成」を開き、終了を14:40に修正して保存します。</p></li>
+            <li><strong>再開した分をもう一件追加する</strong><p>同じ行動を選び、15:00〜16:00で追加します。通話も記録するなら14:40〜15:00です。元の2時間の記録が重ねて残っていないか確かめます。</p></li>
+          </ol>
+          <h2>正確さが必要な場面を分ける</h2>
+          <p>送信時刻は作業の区切りにはなりますが、そこまで集中が途切れなかった証拠にはなりません。見積もりと確かな時刻をメモで区別しておくと、翌日にも修正できます。</p>
+          <p>振り返りには概算が役立ちます。分単位の請求や勤務報告に使う場合は、必要な精度に合った計時方法や元の記録を併用してください。</p>
+        </div>
+        <aside class="scope">
+          <h2>無料とPremiumの違い</h2>
+          <dl>
+            <dt>無料</dt>
+            <dd>後からの時刻入力、メモ、既存の記録の修正と追加はすべて無料です。</dd>
+            <dt>Premium</dt>
+            <dd>選んだカレンダーの予定を取り込めます。予定と実際の作業が違う場合は、時刻を確認して直します。</dd>
+          </dl>
+          <a class="jump" href="/daynary-web/#plans">プランを比較する<svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#arrow"/></svg></a>
+          <a class="badge" href="https://apps.apple.com/app/id6807365304"><img src="/daynary-web/assets/app-store-ja.svg" width="109" height="40" alt="App StoreでDaynaryをダウンロード"></a>
+        </aside>
+      </div>
+    </article>
+
+    <section class="wrap related">
+      <h2>あわせて読みたいガイド</h2>
+      <ul class="guide-list">
+          <li><a href="/daynary-web/guides/daily-activity-log/"><span class="symbol day"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#day"/></svg></span><span>1日の行動を<wbr>記録する方法</span><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#arrow"/></svg></a></li>
+          <li><a href="/daynary-web/guides/where-time-goes/"><span class="symbol chart"><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#chart"/></svg></span><span>何に時間を<wbr>使っているか<wbr>調べる方法</span><svg class="icon" aria-hidden="true"><use href="/daynary-web/assets/symbols.svg#arrow"/></svg></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="/daynary-web/"><img src="/daynary-web/assets/icon.png" width="40" height="40" alt="">Daynary</a>
+      <nav aria-label="フッター">
+        <a href="/daynary-web/privacy/">プライバシーポリシー</a>
+        <a href="/daynary-web/terms/">利用規約</a>
+        <a href="/daynary-web/support/">サポート</a>
+        <a href="mailto:daynary.app@gmail.com">daynary.app@gmail.com</a>
+      </nav>
+      <small>© 2026 Daynary</small>
+    </div>
+  </footer>
+</body>
+</html>
